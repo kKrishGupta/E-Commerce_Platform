@@ -61,7 +61,9 @@ const createOrder = async (req, res) => {
       .findById(order._id)
       .populate("items.productId", "name");
 
-    await sendEmail({
+    // Email delivery must not decide whether an order is successful. SMTP can
+    // be temporarily unavailable on hosted platforms after the order is saved.
+    sendEmail({
       to: req.user.email,
       subject: `🎉 Order #${order._id} Confirmed`,
       html: orderSuccessTemplate({
@@ -72,6 +74,8 @@ const createOrder = async (req, res) => {
         address,
         items: populatedOrder.items,
       }),
+    }).catch((emailError) => {
+      console.error("Order confirmation email failed:", emailError.message);
     });
 
     return res.status(201).json({
