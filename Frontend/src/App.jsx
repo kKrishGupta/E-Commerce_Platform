@@ -1,5 +1,5 @@
 import React, { useEffect } from "react";
-import { Routes, Route, useLocation } from "react-router-dom";
+import { Navigate, Routes, Route, useLocation } from "react-router-dom";
 
 import Navbar from "./components/Navbar";
 import Footer from "./components/Footer";
@@ -59,6 +59,7 @@ const App = () => {
           <Route path ="/terms" element ={<Term/>}/>
           <Route path= "/login" element={<Login />} />
           <Route path="/register" element={<Register />} />
+          <Route path="/register/verify-otp" element={<Navigate to="/register" replace />} />
           <Route path="/forgot-password" element={<ForgotPassword />} />
           <Route path="/shop" element={<Shop />} />
           <Route path="/product/:id" element={<ProductDetails />} />
