@@ -1,4 +1,4 @@
-const API_URL = String(import.meta.env.VITE_API_URL || "").replace(/\/+$/, "");
+import { API_URL } from "../config/api";
 
 export const formatAdminCurrency = (amount) =>
   Number(amount || 0).toLocaleString("en-IN", {
