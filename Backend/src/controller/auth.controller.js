@@ -3,6 +3,7 @@ const otpModel = require("../model/otp.model");
 const generateOTP = require("../utils/generateOTP");
 const otpTemplate = require("../templates/otp.template");
 const sendMail = require("../utils/sendMail");
+const isConfiguredAdminEmail = require("../utils/isConfiguredAdminEmail");
 const bcrypt = require("bcryptjs");
 const jwt = require("jsonwebtoken");
 
@@ -180,7 +181,7 @@ console.log("OTP DATA =>", otpData);
       name: otpData.name,
       email: otpData.email,
       password: otpData.password,
-      role: "user",
+      role: isConfiguredAdminEmail(otpData.email) ? "admin" : "user",
       isVerified: true,
     });
 
@@ -251,6 +252,11 @@ const loginUser = async (req,res) =>{
         success: false,
         message: "Invalid Email or Password.",
       });
+    }
+
+    if (user.role !== "admin" && isConfiguredAdminEmail(user.email)) {
+      user.role = "admin";
+      await user.save();
     }
 
       const token = jwt.sign(
@@ -520,6 +526,20 @@ try{
     })
   }
 }
+
+const getCurrentUser = async (req, res) => {
+  return res.status(200).json({
+    success: true,
+    user: {
+      id: req.user._id,
+      name: req.user.name,
+      email: req.user.email,
+      role: req.user.role,
+      isVerified: req.user.isVerified,
+      createdAt: req.user.createdAt,
+    },
+  });
+};
 
 const sendForgotPasswordOtp = async(req,res) =>{
   try{
@@ -815,4 +835,5 @@ module.exports = {
   logoutUser,
   resetPassword,
   getUsers,
+  getCurrentUser,
 };

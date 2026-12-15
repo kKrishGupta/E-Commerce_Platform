@@ -31,6 +31,7 @@ import {
 } from "react-icons/fa";
 import { AuthContext } from "../context/AuthContext";
 import { clearCart, getTotals } from "../redux/cartSlice";
+import ProductImage from "../components/ProductImage";
 import "../styles/Checkout.css";
 
 const FREE_SHIPPING_TARGET = 4999;
@@ -483,7 +484,7 @@ const Checkout = () => {
       checkout.open();
     });
 
-    const verifyResponse = await fetch(`{API_URL}/api/payments/verify`, {
+    const verifyResponse = await fetch(`${API_URL}/api/payments/verify`, {
       method: "POST",
       headers: {
         "Content-Type": "application/json",
@@ -972,8 +973,8 @@ const Checkout = () => {
 
                 return (
                   <div className="checkout-product-row" key={item._id}>
-                    <img
-                      src={item.imageUrl || "/image.png"}
+                    <ProductImage
+                      product={item}
                       alt={item.name || "Product"}
                     />
                     <div>

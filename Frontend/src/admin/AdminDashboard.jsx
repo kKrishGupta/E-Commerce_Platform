@@ -1,4 +1,5 @@
 import { useContext, useEffect, useMemo, useState } from "react";
+import { Link } from "react-router-dom";
 import {
   FaBell,
   FaBoxOpen,
@@ -16,6 +17,8 @@ import {
   FaStore,
   FaTruck,
   FaUsers,
+  FaPlus,
+  FaBoxes,
 } from "react-icons/fa";
 
 import { AuthContext } from "../context/AuthContext";
@@ -103,6 +106,10 @@ const AdminDashboard = () => {
       .filter((order) => getOrderStatus(order) !== "cancelled")
       .reduce((total, order) => total + getOrderTotal(order), 0);
 
+    const completedRevenue = orders
+      .filter((order) => getOrderStatus(order) === "delivered")
+      .reduce((total, order) => total + getOrderTotal(order), 0);
+
     const todayRevenue = orders
       .filter((order) => {
         const date = new Date(order?.createdAt);
@@ -171,6 +178,7 @@ const AdminDashboard = () => {
       cancelledOrders,
       categoryMap,
       completedOrders,
+      completedRevenue,
       lowStockProducts,
       monthlyRevenue,
       orders,
@@ -258,6 +266,12 @@ const AdminDashboard = () => {
     <AdminLayout
       title="Admin Dashboard"
       subtitle="Enterprise control center for ShopNest operations."
+      actions={
+        <>
+          <Link to="/admin/products" className="admin-secondary-btn"><FaBoxes /> Manage Products</Link>
+          <Link to="/admin/add-product" className="admin-primary-btn"><FaPlus /> Add Product</Link>
+        </>
+      }
     >
       {error && <div className="admin-alert admin-alert-error">{error}</div>}
 
@@ -294,16 +308,34 @@ const AdminDashboard = () => {
                 </div>
                 <FaChartLine />
               </div>
-              <div className="admin-chart-bars">
-                {[derived.revenue, derived.monthlyRevenue, derived.todayRevenue, derived.pendingOrders.length * 1000].map(
-                  (value, index) => (
-                    <span
-                      className={`admin-bar admin-bar-${index + 1}`}
-                      key={`revenue-${index}`}
-                      title={String(value)}
-                    ></span>
-                  )
-                )}
+              <div className="admin-chart-bars" aria-label="Revenue comparison chart">
+                {[
+                  ["Total", derived.revenue],
+                  ["This month", derived.monthlyRevenue],
+                  ["Today", derived.todayRevenue],
+                  ["Delivered", derived.completedRevenue],
+                ].map(([label, value]) => {
+                  const chartValues = [
+                    derived.revenue,
+                    derived.monthlyRevenue,
+                    derived.todayRevenue,
+                    derived.completedRevenue,
+                  ];
+                  const maxValue = Math.max(...chartValues, 1);
+                  const height = value > 0 ? Math.max((value / maxValue) * 100, 8) : 4;
+
+                  return (
+                    <div className="admin-bar-group" key={label}>
+                      <div className="admin-bar-value">{formatAdminCurrency(value)}</div>
+                      <span
+                        className="admin-bar"
+                        style={{ height: `${height}%` }}
+                        title={`${label}: ${formatAdminCurrency(value)}`}
+                      ></span>
+                      <span className="admin-bar-label">{label}</span>
+                    </div>
+                  );
+                })}
               </div>
             </article>
 
@@ -322,7 +354,7 @@ const AdminDashboard = () => {
               </div>
             </article>
 
-            <article className="admin-panel">
+            <article className="admin-panel admin-category-panel">
               <div className="admin-panel-heading">
                 <div>
                   <span className="admin-kicker">Distribution</span>
@@ -330,7 +362,7 @@ const AdminDashboard = () => {
                 </div>
                 <FaLayerGroup />
               </div>
-              <div className="admin-list-compact">
+              <div className="admin-list-compact admin-category-list">
                 {Object.entries(derived.categoryMap).length ? (
                   Object.entries(derived.categoryMap).map(([category, count]) => (
                     <div key={category}>

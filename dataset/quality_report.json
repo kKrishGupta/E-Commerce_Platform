@@ -1,0 +1,176 @@
+{
+  "total_products": 200,
+  "valid_products": 200,
+  "duplicate_products": 0,
+  "missing_prices": 0,
+  "missing_images": 0,
+  "missing_ratings": 0,
+  "missing_specifications": 0,
+  "invalid_urls": 0,
+  "average_data_quality_score": 100.0,
+  "average_confidence_score": 0.98,
+  "average_quality_score": 80.51,
+  "average_value_for_money_score": 81.45,
+  "category_summaries": {
+    "Women's fashion": {
+      "product_count": 10,
+      "average_price": 2446.3,
+      "min_price": 799.0,
+      "max_price": 4990.0,
+      "average_rating": 4.32,
+      "average_discount_percent": 43.24,
+      "average_quality_score": 76.04,
+      "image_coverage": "100.0%"
+    },
+    "Smartphones": {
+      "product_count": 25,
+      "average_price": 52251.08,
+      "min_price": 13499.0,
+      "max_price": 164999.0,
+      "average_rating": 4.36,
+      "average_discount_percent": 13.5,
+      "average_quality_score": 83.75,
+      "image_coverage": "100.0%"
+    },
+    "Home appliances": {
+      "product_count": 15,
+      "average_price": 22054.27,
+      "min_price": 1499.0,
+      "max_price": 45900.0,
+      "average_rating": 4.27,
+      "average_discount_percent": 33.93,
+      "average_quality_score": 80.9,
+      "image_coverage": "100.0%"
+    },
+    "Smartwatches & wearables": {
+      "product_count": 10,
+      "average_price": 17817.8,
+      "min_price": 1199.0,
+      "max_price": 46490.0,
+      "average_rating": 4.28,
+      "average_discount_percent": 39.95,
+      "average_quality_score": 76.51,
+      "image_coverage": "100.0%"
+    },
+    "TVs & entertainment": {
+      "product_count": 10,
+      "average_price": 40393.6,
+      "min_price": 3999.0,
+      "max_price": 114990.0,
+      "average_rating": 4.41,
+      "average_discount_percent": 38.7,
+      "average_quality_score": 82.52,
+      "image_coverage": "100.0%"
+    },
+    "Books & educational products": {
+      "product_count": 10,
+      "average_price": 405.2,
+      "min_price": 149.0,
+      "max_price": 890.0,
+      "average_rating": 4.66,
+      "average_discount_percent": 28.8,
+      "average_quality_score": 84.62,
+      "image_coverage": "100.0%"
+    },
+    "Laptops": {
+      "product_count": 15,
+      "average_price": 105905.93,
+      "min_price": 33990.0,
+      "max_price": 379900.0,
+      "average_rating": 4.43,
+      "average_discount_percent": 17.14,
+      "average_quality_score": 83.34,
+      "image_coverage": "100.0%"
+    },
+    "Audio — earbuds/headphones/speakers": {
+      "product_count": 15,
+      "average_price": 14077.33,
+      "min_price": 1099.0,
+      "max_price": 34900.0,
+      "average_rating": 4.39,
+      "average_discount_percent": 33.93,
+      "average_quality_score": 80.55,
+      "image_coverage": "100.0%"
+    },
+    "Men's fashion": {
+      "product_count": 10,
+      "average_price": 2348.6,
+      "min_price": 899.0,
+      "max_price": 5999.0,
+      "average_rating": 4.34,
+      "average_discount_percent": 40.03,
+      "average_quality_score": 77.25,
+      "image_coverage": "100.0%"
+    },
+    "Beauty & personal care": {
+      "product_count": 10,
+      "average_price": 4000.3,
+      "min_price": 225.0,
+      "max_price": 34900.0,
+      "average_rating": 4.3,
+      "average_discount_percent": 21.69,
+      "average_quality_score": 80.08,
+      "image_coverage": "100.0%"
+    },
+    "Kitchen appliances & cookware": {
+      "product_count": 15,
+      "average_price": 4294.53,
+      "min_price": 599.0,
+      "max_price": 14990.0,
+      "average_rating": 4.23,
+      "average_discount_percent": 37.25,
+      "average_quality_score": 81.11,
+      "image_coverage": "100.0%"
+    },
+    "Footwear": {
+      "product_count": 10,
+      "average_price": 4777.8,
+      "min_price": 999.0,
+      "max_price": 13999.0,
+      "average_rating": 4.35,
+      "average_discount_percent": 36.04,
+      "average_quality_score": 81.48,
+      "image_coverage": "100.0%"
+    },
+    "Toys & baby products": {
+      "product_count": 10,
+      "average_price": 1744.0,
+      "min_price": 449.0,
+      "max_price": 4299.0,
+      "average_rating": 4.46,
+      "average_discount_percent": 27.81,
+      "average_quality_score": 79.19,
+      "image_coverage": "100.0%"
+    },
+    "Mobile/electronic accessories": {
+      "product_count": 15,
+      "average_price": 2640.87,
+      "min_price": 349.0,
+      "max_price": 13990.0,
+      "average_rating": 4.31,
+      "average_discount_percent": 38.64,
+      "average_quality_score": 78.14,
+      "image_coverage": "100.0%"
+    },
+    "Home décor & organization": {
+      "product_count": 10,
+      "average_price": 1934.1,
+      "min_price": 349.0,
+      "max_price": 7499.0,
+      "average_rating": 4.26,
+      "average_discount_percent": 44.63,
+      "average_quality_score": 80.24,
+      "image_coverage": "100.0%"
+    },
+    "Sports & fitness": {
+      "product_count": 10,
+      "average_price": 1872.1,
+      "min_price": 199.0,
+      "max_price": 8999.0,
+      "average_rating": 4.16,
+      "average_discount_percent": 40.77,
+      "average_quality_score": 76.87,
+      "image_coverage": "100.0%"
+    }
+  }
+}

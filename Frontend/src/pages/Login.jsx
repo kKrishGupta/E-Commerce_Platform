@@ -1,12 +1,13 @@
 import React, { useContext, useState } from "react";
 import { Link, useLocation, useNavigate } from "react-router-dom";
+import { FaEye, FaEyeSlash } from "react-icons/fa";
 import { AuthContext } from "../context/AuthContext";
 import "../styles/Auth.css";
 import {API_URL} from "../config/api";
 
 const getRedirectPath = (user, requestedPath) => {
-  if (user?.role === "admin") {
-    return requestedPath || "/admin";
+  if (String(user?.role || "").toLowerCase() === "admin") {
+    return requestedPath?.startsWith("/admin") ? requestedPath : "/admin";
   }
 
   if (requestedPath && !requestedPath.startsWith("/admin")) {
@@ -25,6 +26,7 @@ const Login = () => {
   const [mode, setMode] = useState("password");
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
+  const [showPassword, setShowPassword] = useState(false);
   const [otp, setOtp] = useState("");
   const [otpSent, setOtpSent] = useState(false);
   const [isLoading, setIsLoading] = useState(false);
@@ -193,14 +195,25 @@ const Login = () => {
         {mode === "password" ? (
           <label className="auth-field">
             <span>Password</span>
-            <input
-              type="password"
-              placeholder="Enter your password"
-              value={password}
-              onChange={(event) => setPassword(event.target.value)}
-              required
-              disabled={isLoading}
-            />
+            <div className="password-input-container">
+              <input
+                type={showPassword ? "text" : "password"}
+                placeholder="Enter your password"
+                value={password}
+                onChange={(event) => setPassword(event.target.value)}
+                required
+                disabled={isLoading}
+              />
+              <button
+                type="button"
+                className="password-toggle-btn"
+                onClick={() => setShowPassword(!showPassword)}
+                aria-label={showPassword ? "Hide password" : "Show password"}
+                title={showPassword ? "Hide password" : "Show password"}
+              >
+                {showPassword ? <FaEyeSlash /> : <FaEye />}
+              </button>
+            </div>
           </label>
         ) : (
           otpSent && (

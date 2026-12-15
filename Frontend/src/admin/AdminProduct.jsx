@@ -2,6 +2,7 @@ import { useCallback, useContext, useEffect, useMemo, useState } from "react";
 import { Link } from "react-router-dom";
 import { FaEdit, FaEye, FaPlus, FaSearch, FaSpinner, FaTrash } from "react-icons/fa";
 
+import ProductImage from "../components/ProductImage";
 import { AuthContext } from "../context/AuthContext";
 import AdminLayout from "./AdminLayout";
 import {
@@ -256,7 +257,7 @@ const AdminProduct = () => {
                     </td>
                     <td>
                       <div className="admin-product-cell">
-                        <img src={product?.imageUrl || "/image.png"} alt={product?.name || "Product"} />
+                        <ProductImage product={product} alt={product?.name || "Product"} />
                         <div>
                           <strong>{product?.name}</strong>
                           <small>{product?.description}</small>

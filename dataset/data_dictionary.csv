@@ -1,0 +1,23 @@
+field_name,data_type,description,source_or_derived,allowed_values,example
+product_id,string,Unique product identifier in sequential format PROD0001-PROD0200,source,PROD0001..PROD0200,PROD0001
+product_name,string,Full official commercial title of the product,source,Free text,Apple iPhone 16 Pro Max (256 GB)
+brand,string,Brand or manufacturer trademark name,source,Verified Brand Names,Apple
+manufacturer,string,Legal manufacturing entity or corporation,source,Free text,Apple Inc.
+model_number,string,Manufacturer model identification code,source,Alphanumeric,MYW23HN/A
+sku,string,Stock keeping unit identifier,source,Alphanumeric,APP-MYW23HN/A
+category,string,Primary dataset product taxonomy category,source,16 Target Categories,Smartphones
+subcategory,string,Secondary sub-category classification,source,Free text,Premium Flagship
+mrp,float,Maximum Retail Price in Indian Rupees (INR ₹),source,>= 0.0,144900.0
+selling_price,float,Observed market selling price in INR ₹ at collection time,source,0.0 < price <= mrp,144900.0
+discount_amount,float,Derived price reduction amount (mrp - selling_price),derived,>= 0.0,0.0
+discount_percentage,float,Derived percentage discount from MRP ((mrp - sp)/mrp)*100,derived,0.0 - 100.0,0.0
+currency,string,Currency code for monetary prices,source,INR,INR
+price_status,string,Stock or availability state of product,source,"In Stock, Out of Stock, Limited Stock",In Stock
+rating,float,Average customer rating score out of 5,source,1.0 - 5.0,4.7
+review_count,integer,Total count of customer reviews/ratings,source,>= 0,1850
+quality_score,float,Derived composite product quality metric (0-100 scale),derived,0.0 - 100.0,89.35
+value_for_money_score,float,Derived value-for-money index score (0-100 scale),derived,0.0 - 100.0,67.85
+primary_image_url,string,Verified high resolution CDN product image URL,source,Valid HTTPS URL,https://m.media-amazon.com/images/I/61bf25aG9ML._SL1500_.jpg
+product_url,string,Direct source e-commerce product page listing URL,source,Valid HTTPS URL,https://www.amazon.in/dp/B0DGJFB25C
+source_platform,string,Platform marketplace or store name,source,"Amazon India, Flipkart, Croma, Official Store",Amazon India
+data_collected_at,string,ISO 8601 collection timestamp,source,YYYY-MM-DDTHH:mm:ssZ,2026-09-30T01:26:04Z

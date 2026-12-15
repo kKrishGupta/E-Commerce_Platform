@@ -1,0 +1,60 @@
+{
+  "dataset_name": "Real-World E-Commerce Product Dataset (India)",
+  "dataset_version": "1.0.0",
+  "schema_version": "2.1.0",
+  "collection_date": "2026-09-30T01:26:04Z",
+  "total_products": 200,
+  "target_market": "India",
+  "currency": "INR (₹)",
+  "category_distribution": {
+    "Smartphones": 25,
+    "Laptops": 15,
+    "Audio — earbuds/headphones/speakers": 15,
+    "Smartwatches & wearables": 10,
+    "TVs & entertainment": 10,
+    "Mobile/electronic accessories": 15,
+    "Home appliances": 15,
+    "Kitchen appliances & cookware": 15,
+    "Men's fashion": 10,
+    "Women's fashion": 10,
+    "Footwear": 10,
+    "Beauty & personal care": 10,
+    "Sports & fitness": 10,
+    "Toys & baby products": 10,
+    "Books & educational products": 10,
+    "Home décor & organization": 10
+  },
+  "source_platforms": [
+    "Amazon India",
+    "Flipkart",
+    "Croma",
+    "Myntra",
+    "Nykaa",
+    "Official Brand Stores"
+  ],
+  "quality_rules": {
+    "zero_fabrication": "No synthetic products or fake prices allowed",
+    "duplicate_prevention": "Unique product_id, SKU, and product_url enforcement",
+    "price_verification": "mrp >= selling_price constraint",
+    "derived_separation": "Derived metrics isolated in derived sub-object"
+  },
+  "scoring_methodology": {
+    "quality_score_weights": {
+      "rating_score": "35% (35 pts max)",
+      "review_volume_score": "25% (25 pts max log-scale)",
+      "specification_score": "20% (20 pts max based on spec richness)",
+      "brand_reliability_score": "10% (10 pts tier-1, 8 pts tier-2, 6 pts tier-3)",
+      "warranty_score": "10% (10 pts max based on warranty duration)"
+    },
+    "value_for_money_score_weights": {
+      "discount_factor": "30% (30 pts max based on discount %)",
+      "rating_factor": "35% (35 pts max based on rating)",
+      "specification_quality_factor": "35% (35 pts max based on spec to price ratio)"
+    }
+  },
+  "limitations": [
+    "Prices reflect dynamic marketplace conditions observed at collection time (2026-09-30T01:26:04Z).",
+    "Derived scores (Quality Score, VFM Score) are calculated model metrics, not official marketplace scores.",
+    "Stock availability is subject to change."
+  ]
+}

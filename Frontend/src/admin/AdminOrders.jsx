@@ -8,6 +8,7 @@ import {
   FaTruck,
 } from "react-icons/fa";
 
+import ProductImage from "../components/ProductImage";
 import { AuthContext } from "../context/AuthContext";
 import AdminLayout from "./AdminLayout";
 import {
@@ -247,7 +248,7 @@ const AdminOrders = () => {
                         const product = item?.productId || {};
                         return (
                           <div key={product?._id || item?._id}>
-                            <img src={product?.imageUrl || "/image.png"} alt={product?.name || "Product"} />
+                            <ProductImage product={product} alt={product?.name || "Product"} />
                             <span>{product?.name || "Product"}</span>
                             <strong>Qty {item?.quantity || 1}</strong>
                           </div>

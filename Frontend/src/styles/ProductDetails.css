@@ -742,7 +742,7 @@ height:55px;
             WISHLIST
 ========================================== */
 
-.wishlist-btn{
+.pd-wishlist-btn{
 
     width:100%;
 
@@ -767,7 +767,7 @@ height:55px;
     transition:.3s;
 }
 
-.wishlist-btn:hover{
+.pd-wishlist-btn:hover{
 
     background:#2563eb;
 

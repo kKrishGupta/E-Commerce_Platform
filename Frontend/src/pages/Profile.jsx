@@ -23,6 +23,8 @@ import {
   FaUserShield,
 } from "react-icons/fa";
 
+import ProductImage from "../components/ProductImage";
+import { PRODUCT_IMAGE_FALLBACK } from "../utils/productImage";
 import { AuthContext } from "../context/AuthContext";
 import "../styles/profile.css";
 import { API_URL } from "../config/api";
@@ -125,7 +127,7 @@ const getFirstProduct = (order) => {
       product?.imageUrl ||
       firstItem?.imageUrl ||
       firstItem?.image ||
-      "/image.png",
+      PRODUCT_IMAGE_FALLBACK,
     name:
       product?.name ||
       firstItem?.name ||
@@ -504,7 +506,7 @@ const Profile = () => {
                   </div>
 
                   <div className="order-body">
-                    <img src={product.imageUrl} alt={product.name} />
+                    <ProductImage product={product} alt={product.name} />
 
                     <div className="order-details">
                       <h4>{product.name}</h4>
@@ -659,7 +661,7 @@ const Profile = () => {
           <div className="wishlist-grid">
             {wishlistItems.slice(0, 3).map((item) => (
               <div className="wishlist-item" key={item?._id || item?.id || item?.name}>
-                <img src={item?.imageUrl || "/image.png"} alt={item?.name || "Wishlist product"} />
+                <ProductImage product={item} alt={item?.name || "Wishlist product"} />
                 <h4>{item?.name || "Wishlist Product"}</h4>
                 <span>{formatCurrency(item?.price)}</span>
               </div>

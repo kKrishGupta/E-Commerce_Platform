@@ -1,5 +1,5 @@
-import React from "react";
-import { Routes, Route } from "react-router-dom";
+import React, { useEffect } from "react";
+import { Routes, Route, useLocation } from "react-router-dom";
 
 import Navbar from "./components/Navbar";
 import Footer from "./components/Footer";
@@ -27,10 +27,29 @@ import AdminProduct from "./admin/AdminProduct";
 import AdminOrders from "./admin/AdminOrders";
 import AdminUsers from "./admin/AdminUsers";
 
+const ScrollManager = () => {
+  const { pathname, hash } = useLocation();
+
+  useEffect(() => {
+    const frame = window.requestAnimationFrame(() => {
+      if (hash) {
+        document.getElementById(hash.slice(1))?.scrollIntoView({ block: "start" });
+      } else {
+        window.scrollTo({ top: 0, left: 0, behavior: "auto" });
+      }
+    });
+
+    return () => window.cancelAnimationFrame(frame);
+  }, [pathname, hash]);
+
+  return null;
+};
+
 const App = () => {
   return (
     <>
       <Navbar />
+      <ScrollManager />
       <Routes>
           <Route path="/" element={<Home />} />
           <Route path="/about" element={<About />} />
@@ -49,6 +68,10 @@ const App = () => {
           <Route path="/cart/" element={<Cart />} />
           <Route path="/checkout" element={<CheckOut />} />
           <Route path="/order-success" element={<OrderSuccess />} />
+          {/* OrderSuccess and the navbar both point here; keep order history on
+              the same authenticated profile/order data source. */}
+          <Route path="/orders" element={<Profile />} />
+          <Route path="/order" element={<Profile />} />
           <Route path="/profile" element={<Profile />} />
           <Route path ="/admin" element ={<AdminDashboard />}/>
           <Route path = "/admin/add-product" element ={<AddProduct />}/>

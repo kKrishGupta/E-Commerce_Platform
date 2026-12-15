@@ -1,5 +1,6 @@
 import React, { useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
+import { FaEye, FaEyeSlash } from "react-icons/fa";
 import { API_URL } from "../config/api";
 import "../styles/Auth.css";
 
@@ -7,6 +8,7 @@ const Register = () => {
   const [name, setName] = useState("");
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
+  const [showPassword, setShowPassword] = useState(false);
   const [isLoading, setIsLoading] = useState(false);
   const [error, setError] = useState("");
   const [message, setMessage] = useState("");
@@ -86,15 +88,26 @@ const Register = () => {
 
         <label className="auth-field">
           <span>Password</span>
-          <input
-            type="password"
-            minLength="8"
-            placeholder="Minimum 8 characters"
-            value={password}
-            onChange={(event) => setPassword(event.target.value)}
-            required
-            disabled={isLoading}
-          />
+          <div className="password-input-container">
+            <input
+              type={showPassword ? "text" : "password"}
+              minLength="8"
+              placeholder="Minimum 8 characters"
+              value={password}
+              onChange={(event) => setPassword(event.target.value)}
+              required
+              disabled={isLoading}
+            />
+            <button
+              type="button"
+              className="password-toggle-btn"
+              onClick={() => setShowPassword(!showPassword)}
+              aria-label={showPassword ? "Hide password" : "Show password"}
+              title={showPassword ? "Hide password" : "Show password"}
+            >
+              {showPassword ? <FaEyeSlash /> : <FaEye />}
+            </button>
+          </div>
         </label>
 
         <button type="submit" className="btn" disabled={isLoading}>

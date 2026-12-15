@@ -1,16 +1,40 @@
 import React, { createContext, useEffect, useState } from "react";
+import { API_URL } from "../config/api";
 
 export const AuthContext = createContext();
 
 export const AuthProvider = ({ children }) => {
   const [user, setUser] = useState(null);
+  const [isAuthReady, setIsAuthReady] = useState(false);
 
   useEffect(() => {
     const savedUser = localStorage.getItem("user");
 
-    if (savedUser) {
-      setUser(JSON.parse(savedUser));
+    const parsedUser = savedUser ? JSON.parse(savedUser) : null;
+    if (parsedUser) setUser(parsedUser);
+
+    const token = localStorage.getItem("token") || parsedUser?.token || "";
+    if (!token) {
+      setIsAuthReady(true);
+      return;
     }
+
+    fetch(`${API_URL}/api/auth/me`, {
+      headers: { Authorization: `Bearer ${token}` },
+    })
+      .then(async (response) => {
+        const data = await response.json().catch(() => ({}));
+        if (!response.ok) throw new Error(data?.message || "Session expired");
+        const refreshedUser = { ...data.user, token };
+        setUser(refreshedUser);
+        localStorage.setItem("user", JSON.stringify(refreshedUser));
+      })
+      .catch(() => {
+        localStorage.removeItem("user");
+        localStorage.removeItem("token");
+        setUser(null);
+      })
+      .finally(() => setIsAuthReady(true));
   }, []);
 
   const login = (userData, token) => {
@@ -47,6 +71,7 @@ export const AuthProvider = ({ children }) => {
     <AuthContext.Provider
       value={{
         user,
+        isAuthReady,
         login,
         logout,
       }}

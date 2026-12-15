@@ -18,6 +18,9 @@ import {
 } from "react-icons/fa";
 
 import { addToCart } from "../redux/cartSlice";
+import { getProductImage } from "../utils/productImage";
+import { matchesCategory } from "../utils/productCategory";
+import ProductImage from "../components/ProductImage";
 import "../styles/Shop.css";
 
 const PAGE_SIZE = 12;
@@ -193,8 +196,12 @@ const Shop = () => {
         product?.category || ""
       }`.toLowerCase();
 
-      const matchesSearch = !searchText || haystack.includes(searchText);
-      const matchesCategory = category === "all" || product?.category === category;
+      const matchesSearch =
+        !searchText ||
+        haystack.includes(searchText) ||
+        matchesCategory(product?.category, searchText);
+      const matchesSelectedCategory =
+        category === "all" || matchesCategory(product?.category, category);
       const matchesPrice = !activePriceLimit || price <= activePriceLimit;
       const matchesStock =
         stockFilter === "all" ||
@@ -202,7 +209,12 @@ const Shop = () => {
         (stockFilter === "low" && stock > 0 && stock <= 5) ||
         (stockFilter === "out" && stock <= 0);
 
-      return matchesSearch && matchesCategory && matchesPrice && matchesStock;
+      return (
+        matchesSearch &&
+        matchesSelectedCategory &&
+        matchesPrice &&
+        matchesStock
+      );
     });
 
     return nextProducts.sort((firstProduct, secondProduct) => {
@@ -257,7 +269,7 @@ const Shop = () => {
       return;
     }
 
-    dispatch(addToCart(product));
+    dispatch(addToCart({ ...product, imageUrl: getProductImage(product) }));
     setNotice(`${product?.name || "Product"} added to cart.`);
   };
 
@@ -492,8 +504,8 @@ const Shop = () => {
                           <FaHeart />
                         </button>
 
-                        <img
-                          src={product?.imageUrl || "/image.png"}
+                        <ProductImage
+                          product={product}
                           alt={product?.name || "Product"}
                           loading="lazy"
                         />

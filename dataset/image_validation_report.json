@@ -1,0 +1,3295 @@
+{
+  "generatedAt": "2026-12-15T05:44:34.303Z",
+  "total": 200,
+  "valid": 0,
+  "invalid": 200,
+  "duplicateImageGroups": [
+    {
+      "url": "https://m.media-amazon.com/images/I/71g4aJjQYSL._SL1500_.jpg",
+      "productIds": [
+        "PROD0033",
+        "PROD0103",
+        "PROD0175"
+      ]
+    },
+    {
+      "url": "https://m.media-amazon.com/images/I/61KNJav3S9L._SL1500_.jpg",
+      "productIds": [
+        "PROD0043",
+        "PROD0116",
+        "PROD0195"
+      ]
+    },
+    {
+      "url": "https://m.media-amazon.com/images/I/71b86nZ6-vL._SL1500_.jpg",
+      "productIds": [
+        "PROD0044",
+        "PROD0117",
+        "PROD0196"
+      ]
+    },
+    {
+      "url": "https://m.media-amazon.com/images/I/61b7U2-ZqGL._SL1500_.jpg",
+      "productIds": [
+        "PROD0045",
+        "PROD0113",
+        "PROD0192"
+      ]
+    },
+    {
+      "url": "https://m.media-amazon.com/images/I/51rP-a5g8fL._SL1500_.jpg",
+      "productIds": [
+        "PROD0046",
+        "PROD0104",
+        "PROD0176"
+      ]
+    },
+    {
+      "url": "https://m.media-amazon.com/images/I/61A1uN60ZBL._SL1500_.jpg",
+      "productIds": [
+        "PROD0048",
+        "PROD0120",
+        "PROD0199"
+      ]
+    },
+    {
+      "url": "https://m.media-amazon.com/images/I/61N-G5S3-YL._SL1500_.jpg",
+      "productIds": [
+        "PROD0049",
+        "PROD0121",
+        "PROD0200"
+      ]
+    },
+    {
+      "url": "https://m.media-amazon.com/images/I/61K-aD897-L._SL1500_.jpg",
+      "productIds": [
+        "PROD0050",
+        "PROD0122"
+      ]
+    },
+    {
+      "url": "https://m.media-amazon.com/images/I/71R2-P6m6HL._SL1500_.jpg",
+      "productIds": [
+        "PROD0051",
+        "PROD0114",
+        "PROD0123",
+        "PROD0193"
+      ]
+    },
+    {
+      "url": "https://m.media-amazon.com/images/I/5108uK7s-SL._SL1500_.jpg",
+      "productIds": [
+        "PROD0052",
+        "PROD0115",
+        "PROD0124",
+        "PROD0194"
+      ]
+    },
+    {
+      "url": "https://m.media-amazon.com/images/I/61yBHA5-nSL._SL1500_.jpg",
+      "productIds": [
+        "PROD0053",
+        "PROD0125"
+      ]
+    },
+    {
+      "url": "https://m.media-amazon.com/images/I/71y90J5mJVL._SL1500_.jpg",
+      "productIds": [
+        "PROD0054",
+        "PROD0118",
+        "PROD0126",
+        "PROD0197"
+      ]
+    },
+    {
+      "url": "https://m.media-amazon.com/images/I/71Y8+kQWdPL._SL1500_.jpg",
+      "productIds": [
+        "PROD0055",
+        "PROD0119",
+        "PROD0127",
+        "PROD0198"
+      ]
+    },
+    {
+      "url": "https://m.media-amazon.com/images/I/71e-S3mZ8bL._SL1500_.jpg",
+      "productIds": [
+        "PROD0056",
+        "PROD0128"
+      ]
+    },
+    {
+      "url": "https://m.media-amazon.com/images/I/718tS-3L6CL._SL1500_.jpg",
+      "productIds": [
+        "PROD0057",
+        "PROD0129"
+      ]
+    },
+    {
+      "url": "https://m.media-amazon.com/images/I/61SSVxTS93L._SL1500_.jpg",
+      "productIds": [
+        "PROD0058",
+        "PROD0130"
+      ]
+    },
+    {
+      "url": "https://m.media-amazon.com/images/I/61S9aB8KoCL._SL1500_.jpg",
+      "productIds": [
+        "PROD0059",
+        "PROD0131"
+      ]
+    },
+    {
+      "url": "https://m.media-amazon.com/images/I/61H4hT3Xj4L._SL1500_.jpg",
+      "productIds": [
+        "PROD0060",
+        "PROD0102",
+        "PROD0132",
+        "PROD0174"
+      ]
+    },
+    {
+      "url": "https://m.media-amazon.com/images/I/71n56x616IL._SL1500_.jpg",
+      "productIds": [
+        "PROD0061",
+        "PROD0133"
+      ]
+    },
+    {
+      "url": "https://m.media-amazon.com/images/I/61U0R9S4lJL._SL1500_.jpg",
+      "productIds": [
+        "PROD0062",
+        "PROD0134"
+      ]
+    },
+    {
+      "url": "https://m.media-amazon.com/images/I/61nS-wR8B8L._SL1500_.jpg",
+      "productIds": [
+        "PROD0063",
+        "PROD0135"
+      ]
+    },
+    {
+      "url": "https://m.media-amazon.com/images/I/71e06w6P0YL._SL1500_.jpg",
+      "productIds": [
+        "PROD0064",
+        "PROD0136"
+      ]
+    },
+    {
+      "url": "https://m.media-amazon.com/images/I/71sUjV8-sFL._SL1500_.jpg",
+      "productIds": [
+        "PROD0065",
+        "PROD0137"
+      ]
+    },
+    {
+      "url": "https://m.media-amazon.com/images/I/81m9D71R7-L._SL1500_.jpg",
+      "productIds": [
+        "PROD0066",
+        "PROD0138"
+      ]
+    },
+    {
+      "url": "https://m.media-amazon.com/images/I/71d5fMDyLQL._SL1500_.jpg",
+      "productIds": [
+        "PROD0067",
+        "PROD0139"
+      ]
+    },
+    {
+      "url": "https://m.media-amazon.com/images/I/71wLp+4N1vL._SL1500_.jpg",
+      "productIds": [
+        "PROD0068",
+        "PROD0140"
+      ]
+    },
+    {
+      "url": "https://m.media-amazon.com/images/I/71E4uV40-8L._SL1500_.jpg",
+      "productIds": [
+        "PROD0069",
+        "PROD0141"
+      ]
+    },
+    {
+      "url": "https://m.media-amazon.com/images/I/71SMRqL-wCL._SL1500_.jpg",
+      "productIds": [
+        "PROD0070",
+        "PROD0142"
+      ]
+    },
+    {
+      "url": "https://m.media-amazon.com/images/I/71vZypjNkPS._SL1500_.jpg",
+      "productIds": [
+        "PROD0071",
+        "PROD0143"
+      ]
+    },
+    {
+      "url": "https://m.media-amazon.com/images/I/71N1iCg41-L._SL1500_.jpg",
+      "productIds": [
+        "PROD0072",
+        "PROD0144"
+      ]
+    },
+    {
+      "url": "https://m.media-amazon.com/images/I/61N7YVjAoyL._SL1500_.jpg",
+      "productIds": [
+        "PROD0073",
+        "PROD0105",
+        "PROD0145",
+        "PROD0177"
+      ]
+    },
+    {
+      "url": "https://m.media-amazon.com/images/I/51T93p59NUL._SL1000_.jpg",
+      "productIds": [
+        "PROD0074",
+        "PROD0146"
+      ]
+    },
+    {
+      "url": "https://m.media-amazon.com/images/I/51rYgHn12BL._SL1200_.jpg",
+      "productIds": [
+        "PROD0075",
+        "PROD0147"
+      ]
+    },
+    {
+      "url": "https://m.media-amazon.com/images/I/61b1FhH1e6L._SL1500_.jpg",
+      "productIds": [
+        "PROD0076",
+        "PROD0148"
+      ]
+    },
+    {
+      "url": "https://m.media-amazon.com/images/I/71lVwl3q-kL._SL1500_.jpg",
+      "productIds": [
+        "PROD0077",
+        "PROD0149"
+      ]
+    },
+    {
+      "url": "https://m.media-amazon.com/images/I/61vGQNUEsGL._SL1500_.jpg",
+      "productIds": [
+        "PROD0078",
+        "PROD0112",
+        "PROD0150",
+        "PROD0191"
+      ]
+    },
+    {
+      "url": "https://m.media-amazon.com/images/I/51Jd306bSFL._SL1500_.jpg",
+      "productIds": [
+        "PROD0079",
+        "PROD0151"
+      ]
+    },
+    {
+      "url": "https://m.media-amazon.com/images/I/617N7Khc1AL._SL1500_.jpg",
+      "productIds": [
+        "PROD0080",
+        "PROD0152"
+      ]
+    },
+    {
+      "url": "https://m.media-amazon.com/images/I/61ni3t1ryQL._SL1500_.jpg",
+      "productIds": [
+        "PROD0081",
+        "PROD0153"
+      ]
+    },
+    {
+      "url": "https://m.media-amazon.com/images/I/51F8oY6gNmL._SL1200_.jpg",
+      "productIds": [
+        "PROD0082",
+        "PROD0154"
+      ]
+    },
+    {
+      "url": "https://m.media-amazon.com/images/I/61b7U+3l1ML._SL1500_.jpg",
+      "productIds": [
+        "PROD0083",
+        "PROD0155"
+      ]
+    },
+    {
+      "url": "https://m.media-amazon.com/images/I/71Yv8qS5dPL._SL1500_.jpg",
+      "productIds": [
+        "PROD0084",
+        "PROD0156"
+      ]
+    },
+    {
+      "url": "https://m.media-amazon.com/images/I/51w7T4G-YOL._SL1500_.jpg",
+      "productIds": [
+        "PROD0085",
+        "PROD0157"
+      ]
+    },
+    {
+      "url": "https://m.media-amazon.com/images/I/61N90jK8HLL._SL1500_.jpg",
+      "productIds": [
+        "PROD0086",
+        "PROD0158"
+      ]
+    },
+    {
+      "url": "https://m.media-amazon.com/images/I/610C-jT8S2L._SL1500_.jpg",
+      "productIds": [
+        "PROD0087",
+        "PROD0159"
+      ]
+    },
+    {
+      "url": "https://m.media-amazon.com/images/I/51K3W6q-B5L._SL1000_.jpg",
+      "productIds": [
+        "PROD0088",
+        "PROD0160"
+      ]
+    },
+    {
+      "url": "https://m.media-amazon.com/images/I/61-vK-D5rFL._SL1500_.jpg",
+      "productIds": [
+        "PROD0089",
+        "PROD0161"
+      ]
+    },
+    {
+      "url": "https://m.media-amazon.com/images/I/51p4-1yJ6EL._SL1200_.jpg",
+      "productIds": [
+        "PROD0090",
+        "PROD0162"
+      ]
+    },
+    {
+      "url": "https://m.media-amazon.com/images/I/71u-O4J0S2L._SL1500_.jpg",
+      "productIds": [
+        "PROD0091",
+        "PROD0163"
+      ]
+    },
+    {
+      "url": "https://m.media-amazon.com/images/I/61N+V8dF8tL._SL1500_.jpg",
+      "productIds": [
+        "PROD0092",
+        "PROD0100",
+        "PROD0109",
+        "PROD0164",
+        "PROD0172"
+      ]
+    },
+    {
+      "url": "https://m.media-amazon.com/images/I/51aYV1rM7LL._SL1000_.jpg",
+      "productIds": [
+        "PROD0093",
+        "PROD0165"
+      ]
+    },
+    {
+      "url": "https://m.media-amazon.com/images/I/51rYgT+8tHL._SL1200_.jpg",
+      "productIds": [
+        "PROD0094",
+        "PROD0166"
+      ]
+    },
+    {
+      "url": "https://m.media-amazon.com/images/I/71fL9WzM7SL._SL1500_.jpg",
+      "productIds": [
+        "PROD0095",
+        "PROD0110",
+        "PROD0167"
+      ]
+    },
+    {
+      "url": "https://m.media-amazon.com/images/I/51N6Z26vEIL._SL1000_.jpg",
+      "productIds": [
+        "PROD0096",
+        "PROD0168"
+      ]
+    },
+    {
+      "url": "https://m.media-amazon.com/images/I/61f9w3rP4LL._SL1500_.jpg",
+      "productIds": [
+        "PROD0097",
+        "PROD0169"
+      ]
+    },
+    {
+      "url": "https://m.media-amazon.com/images/I/51H57bS7hBL._SL1100_.jpg",
+      "productIds": [
+        "PROD0098",
+        "PROD0111",
+        "PROD0170",
+        "PROD0185",
+        "PROD0190"
+      ]
+    },
+    {
+      "url": "https://m.media-amazon.com/images/I/51H1B8hF3FL._SL1000_.jpg",
+      "productIds": [
+        "PROD0099",
+        "PROD0171"
+      ]
+    },
+    {
+      "url": "https://m.media-amazon.com/images/I/51Z-W3bJ2GL._SL1000_.jpg",
+      "productIds": [
+        "PROD0101",
+        "PROD0173"
+      ]
+    },
+    {
+      "url": "https://m.media-amazon.com/images/I/61s8jF+3WML._SL1500_.jpg",
+      "productIds": [
+        "PROD0106",
+        "PROD0178"
+      ]
+    },
+    {
+      "url": "https://m.media-amazon.com/images/I/61p-0l57QfL._SL1500_.jpg",
+      "productIds": [
+        "PROD0107",
+        "PROD0179"
+      ]
+    },
+    {
+      "url": "https://m.media-amazon.com/images/I/71r2n32R44L._SL1500_.jpg",
+      "productIds": [
+        "PROD0108",
+        "PROD0180"
+      ]
+    },
+    {
+      "url": "https://m.media-amazon.com/images/I/81YkqyaFVEL._SL1500_.jpg",
+      "productIds": [
+        "PROD0181",
+        "PROD0186"
+      ]
+    },
+    {
+      "url": "https://m.media-amazon.com/images/I/71g2ednj0JL._SL1500_.jpg",
+      "productIds": [
+        "PROD0182",
+        "PROD0187"
+      ]
+    },
+    {
+      "url": "https://m.media-amazon.com/images/I/71tbalAHYCL._SL1500_.jpg",
+      "productIds": [
+        "PROD0183",
+        "PROD0188"
+      ]
+    },
+    {
+      "url": "https://m.media-amazon.com/images/I/81BE7eeKzAL._SL1500_.jpg",
+      "productIds": [
+        "PROD0184",
+        "PROD0189"
+      ]
+    }
+  ],
+  "unresolved": [
+    {
+      "productId": "PROD0001",
+      "productName": "Apple iPhone 16 Pro Max (256 GB)",
+      "url": "https://m.media-amazon.com/images/I/61bf25aG9ML._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0002",
+      "productName": "Samsung Galaxy S24 Ultra 5G",
+      "url": "https://m.media-amazon.com/images/I/71CXhVyg3YL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0003",
+      "productName": "OnePlus 12 5G (Silky Black)",
+      "url": "https://m.media-amazon.com/images/I/717Qo4MH97L._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0004",
+      "productName": "Xiaomi 14 Ultra (White)",
+      "url": "https://m.media-amazon.com/images/I/71v1dY8qjTL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0005",
+      "productName": "Google Pixel 8 Pro (Bay)",
+      "url": "https://m.media-amazon.com/images/I/71Ydb-2x0rL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0006",
+      "productName": "Apple iPhone 15 (128 GB)",
+      "url": "https://m.media-amazon.com/images/I/71657TiCbiL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0007",
+      "productName": "Samsung Galaxy A55 5G",
+      "url": "https://m.media-amazon.com/images/I/71qGismu6NL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0008",
+      "productName": "OnePlus Nord CE4",
+      "url": "https://m.media-amazon.com/images/I/61g1-tJCYAL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0009",
+      "productName": "Redmi Note 13 Pro+ 5G",
+      "url": "https://m.media-amazon.com/images/I/71N7SikV3ML._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0010",
+      "productName": "Realme 12 Pro+ 5G",
+      "url": "https://m.media-amazon.com/images/I/81Ue-ZlJ5EL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0011",
+      "productName": "Vivo X100 Pro 5G",
+      "url": "https://m.media-amazon.com/images/I/7161mBvH8yL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0012",
+      "productName": "Vivo T3 5G",
+      "url": "https://m.media-amazon.com/images/I/71+Fz11vveL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0013",
+      "productName": "iQOO 12 5G",
+      "url": "https://m.media-amazon.com/images/I/61JS7lF2aqL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0014",
+      "productName": "iQOO Z9 5G",
+      "url": "https://m.media-amazon.com/images/I/61L1Iz15KBL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0015",
+      "productName": "Motorola Edge 50 Pro 5G",
+      "url": "https://m.media-amazon.com/images/I/71aT-68qSFL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0016",
+      "productName": "Moto G84 5G",
+      "url": "https://m.media-amazon.com/images/I/71r5u0Z3n0L._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0017",
+      "productName": "POCO X6 Pro 5G",
+      "url": "https://m.media-amazon.com/images/I/719y6o2x1hL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0018",
+      "productName": "Nothing Phone (2a) 5G",
+      "url": "https://m.media-amazon.com/images/I/713SUp1j7mL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0019",
+      "productName": "Google Pixel 7a",
+      "url": "https://m.media-amazon.com/images/I/61sD0Zp6rFL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0020",
+      "productName": "Tecno Camon 30 Premier 5G",
+      "url": "https://m.media-amazon.com/images/I/71L54f9V42L._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0021",
+      "productName": "Infinix Note 40 Pro 5G",
+      "url": "https://m.media-amazon.com/images/I/71R2c8Jp9GL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0022",
+      "productName": "Lava Agni 2 5G",
+      "url": "https://m.media-amazon.com/images/I/61NqWk4rS3L._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0023",
+      "productName": "Honor 200 5G",
+      "url": "https://m.media-amazon.com/images/I/71+2m0T7S2L._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0024",
+      "productName": "Samsung Galaxy M15 5G",
+      "url": "https://m.media-amazon.com/images/I/81L8q2X6VTL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0025",
+      "productName": "Samsung Galaxy Z Fold6 5G",
+      "url": "https://m.media-amazon.com/images/I/71fV-u8XU2L._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0026",
+      "productName": "Apple MacBook Air M3 (13-inch, 8GB, 256GB SSD)",
+      "url": "https://m.media-amazon.com/images/I/71jG+e7roXL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0027",
+      "productName": "Apple MacBook Pro M3 Max (16-inch, 36GB, 1TB SSD)",
+      "url": "https://m.media-amazon.com/images/I/61+A-TnhN5L._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0028",
+      "productName": "ASUS ROG Strix G16 (2024)",
+      "url": "https://m.media-amazon.com/images/I/71S-T68NInL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0029",
+      "productName": "HP Pavilion 15 (13th Gen Intel Core i5)",
+      "url": "https://m.media-amazon.com/images/I/71u9sJm+31L._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0030",
+      "productName": "Dell XPS 13 9340",
+      "url": "https://m.media-amazon.com/images/I/61rUo1U6eML._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0031",
+      "productName": "Lenovo IdeaPad Slim 3 12th Gen i3",
+      "url": "https://m.media-amazon.com/images/I/61Dw5Z8LzJL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0032",
+      "productName": "Acer Aspire 5 13th Gen i5",
+      "url": "https://m.media-amazon.com/images/I/61xK4K-X7IL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0033",
+      "productName": "Lenovo Legion Slim 5 AMD Ryzen 7",
+      "url": "https://m.media-amazon.com/images/I/71g4aJjQYSL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0034",
+      "productName": "HP Victus Gaming AMD Ryzen 5",
+      "url": "https://m.media-amazon.com/images/I/71+G7-70HGL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0035",
+      "productName": "ASUS Vivobook 15 Intel Core i5",
+      "url": "https://m.media-amazon.com/images/I/71c05lTE03L._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0036",
+      "productName": "MSI Thin 15 Intel Core i7",
+      "url": "https://m.media-amazon.com/images/I/71mW1+YnFML._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0037",
+      "productName": "Apple MacBook Air M2 (13-inch, 8GB, 256GB SSD)",
+      "url": "https://m.media-amazon.com/images/I/7104bC167mL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0038",
+      "productName": "Dell G15 5530 Intel Core i5",
+      "url": "https://m.media-amazon.com/images/I/61-9pU2lY0L._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0039",
+      "productName": "Samsung Galaxy Book4 Pro 360",
+      "url": "https://m.media-amazon.com/images/I/71G1M9ZfOML._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0040",
+      "productName": "Acer Nitro V 15 AMD Ryzen 5",
+      "url": "https://m.media-amazon.com/images/I/71a2B6G4YML._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0041",
+      "productName": "Sony WH-1000XM5 Wireless Noise Cancelling Headphones",
+      "url": "https://m.media-amazon.com/images/I/61+btxzpfDL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0042",
+      "productName": "Apple AirPods Pro (2nd Generation) MagSafe USB-C",
+      "url": "https://m.media-amazon.com/images/I/61SUj2aKoEL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0043",
+      "productName": "boAt Airdopes 141 TWS Earbuds",
+      "url": "https://m.media-amazon.com/images/I/61KNJav3S9L._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0044",
+      "productName": "JBL Flip 6 Portable Bluetooth Speaker",
+      "url": "https://m.media-amazon.com/images/I/71b86nZ6-vL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0045",
+      "productName": "Sony WF-1000XM5 TWS Noise Cancelling Earbuds",
+      "url": "https://m.media-amazon.com/images/I/61b7U2-ZqGL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0046",
+      "productName": "Bose QuietComfort Ultra Wireless Headphones",
+      "url": "https://m.media-amazon.com/images/I/51rP-a5g8fL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0047",
+      "productName": "Marshall Emberton II Portable Bluetooth Speaker",
+      "url": "https://m.media-amazon.com/images/I/71nS8eJ7T2L._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0048",
+      "productName": "Noise Two Wireless Over-Ear Headphones",
+      "url": "https://m.media-amazon.com/images/I/61A1uN60ZBL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0049",
+      "productName": "OnePlus Buds 3 TWS Earbuds",
+      "url": "https://m.media-amazon.com/images/I/61N-G5S3-YL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0050",
+      "productName": "Realme Buds Air 5 Pro TWS",
+      "url": "https://m.media-amazon.com/images/I/61K-aD897-L._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0051",
+      "productName": "Sennheiser Momentum 4 Wireless Headphones",
+      "url": "https://m.media-amazon.com/images/I/71R2-P6m6HL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0052",
+      "productName": "JBL Wave Flex TWS Earbuds",
+      "url": "https://m.media-amazon.com/images/I/5108uK7s-SL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0053",
+      "productName": "Boult Audio Z40 TWS Earbuds",
+      "url": "https://m.media-amazon.com/images/I/61yBHA5-nSL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0054",
+      "productName": "Marshall Stanmore III Wireless Speaker",
+      "url": "https://m.media-amazon.com/images/I/71y90J5mJVL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0055",
+      "productName": "Anker Soundcore Motion+ Bluetooth Speaker",
+      "url": "https://m.media-amazon.com/images/I/71Y8+kQWdPL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0056",
+      "productName": "Apple Watch Series 9 GPS 45mm",
+      "url": "https://m.media-amazon.com/images/I/71e-S3mZ8bL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0057",
+      "productName": "Samsung Galaxy Watch6 LTE 44mm",
+      "url": "https://m.media-amazon.com/images/I/718tS-3L6CL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0058",
+      "productName": "Noise ColorFit Pulse 2 Max Smartwatch",
+      "url": "https://m.media-amazon.com/images/I/61SSVxTS93L._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0059",
+      "productName": "Fire-Boltt Ninja Call Pro Plus 1.83 inch",
+      "url": "https://m.media-amazon.com/images/I/61S9aB8KoCL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0060",
+      "productName": "boAt Wave Call Smartwatch",
+      "url": "https://m.media-amazon.com/images/I/61H4hT3Xj4L._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0061",
+      "productName": "Garmin Forerunner 265 GPS Running Smartwatch",
+      "url": "https://m.media-amazon.com/images/I/71n56x616IL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0062",
+      "productName": "Amazfit GTR 4 Smart Watch",
+      "url": "https://m.media-amazon.com/images/I/61U0R9S4lJL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0063",
+      "productName": "Fitbit Charge 6 Fitness Tracker",
+      "url": "https://m.media-amazon.com/images/I/61nS-wR8B8L._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0064",
+      "productName": "OnePlus Watch 2 Classic Smartwatch",
+      "url": "https://m.media-amazon.com/images/I/71e06w6P0YL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0065",
+      "productName": "Titan Talk Smartwatch with BT Calling",
+      "url": "https://m.media-amazon.com/images/I/71sUjV8-sFL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0066",
+      "productName": "Sony Bravia 55 inch 4K Ultra HD Smart LED TV",
+      "url": "https://m.media-amazon.com/images/I/81m9D71R7-L._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0067",
+      "productName": "Samsung 43 inch Crystal 4K Vivid Pro Smart TV",
+      "url": "https://m.media-amazon.com/images/I/71d5fMDyLQL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0068",
+      "productName": "LG 55 inch 4K Ultra HD Smart OLED TV",
+      "url": "https://m.media-amazon.com/images/I/71wLp+4N1vL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0069",
+      "productName": "Xiaomi 43 inch X Series 4K Ultra HD Smart TV",
+      "url": "https://m.media-amazon.com/images/I/71E4uV40-8L._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0070",
+      "productName": "TCL 65 inch Metallic 4K Ultra HD Google TV",
+      "url": "https://m.media-amazon.com/images/I/71SMRqL-wCL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0071",
+      "productName": "OnePlus 32 inch Y Series HD Ready Smart Android TV",
+      "url": "https://m.media-amazon.com/images/I/71vZypjNkPS._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0072",
+      "productName": "VU 55 inch GloLED 4K Smart Google TV",
+      "url": "https://m.media-amazon.com/images/I/71N1iCg41-L._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0073",
+      "productName": "Sony HT-S20R 5.1ch Dolby Digital Soundbar",
+      "url": "https://m.media-amazon.com/images/I/61N7YVjAoyL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0074",
+      "productName": "Fire TV Stick 4K Streaming Device",
+      "url": "https://m.media-amazon.com/images/I/51T93p59NUL._SL1000_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0075",
+      "productName": "BenQ TH575 Full HD DLP Gaming Projector",
+      "url": "https://m.media-amazon.com/images/I/51rYgHn12BL._SL1200_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0076",
+      "productName": "Anker 622 Magnetic Battery (MagGo) 5000mAh",
+      "url": "https://m.media-amazon.com/images/I/61b1FhH1e6L._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0077",
+      "productName": "Mi 20000mAh 18W Fast Charging Power Bank 3i",
+      "url": "https://m.media-amazon.com/images/I/71lVwl3q-kL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0078",
+      "productName": "Apple 20W USB-C Power Adapter",
+      "url": "https://m.media-amazon.com/images/I/61vGQNUEsGL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0079",
+      "productName": "Samsung 25W USB-C Super Fast Charger",
+      "url": "https://m.media-amazon.com/images/I/51Jd306bSFL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0080",
+      "productName": "SanDisk Ultra 128GB microSDXC Memory Card",
+      "url": "https://m.media-amazon.com/images/I/617N7Khc1AL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0081",
+      "productName": "Logitech MX Master 3S Wireless Mouse",
+      "url": "https://m.media-amazon.com/images/I/61ni3t1ryQL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0082",
+      "productName": "Portronics Auto 10 Bluetooth Car Adapter",
+      "url": "https://m.media-amazon.com/images/I/51F8oY6gNmL._SL1200_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0083",
+      "productName": "Spigen Ultra Hybrid Back Cover for iPhone 15",
+      "url": "https://m.media-amazon.com/images/I/61b7U+3l1ML._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0084",
+      "productName": "Ambrane 10000mAh Power Bank Boosted 20W",
+      "url": "https://m.media-amazon.com/images/I/71Yv8qS5dPL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0085",
+      "productName": "boAt Dual Port Rapid Car Charger 18W",
+      "url": "https://m.media-amazon.com/images/I/51w7T4G-YOL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0086",
+      "productName": "Belkin BoostCharge Pro 3-in-1 Wireless Charger",
+      "url": "https://m.media-amazon.com/images/I/61N90jK8HLL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0087",
+      "productName": "Kingston DataTraveler Exodia 64GB USB Pen Drive",
+      "url": "https://m.media-amazon.com/images/I/610C-jT8S2L._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0088",
+      "productName": "TP-Link Archer C6 AC1200 Wi-Fi Router",
+      "url": "https://m.media-amazon.com/images/I/51K3W6q-B5L._SL1000_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0089",
+      "productName": "Amazon Basics USB-C to Lightning Cable 3ft",
+      "url": "https://m.media-amazon.com/images/I/61-vK-D5rFL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0090",
+      "productName": "Portronics Toad II Wireless Optical Mouse",
+      "url": "https://m.media-amazon.com/images/I/51p4-1yJ6EL._SL1200_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0091",
+      "productName": "LG 7 kg 5 Star Inverter Front Load Washer",
+      "url": "https://m.media-amazon.com/images/I/71u-O4J0S2L._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0092",
+      "productName": "Samsung 236 L 3 Star Frost Free Refrigerator",
+      "url": "https://m.media-amazon.com/images/I/61N+V8dF8tL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0093",
+      "productName": "Daikin 1.5 Ton 5 Star Inverter Split AC",
+      "url": "https://m.media-amazon.com/images/I/51aYV1rM7LL._SL1000_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0094",
+      "productName": "Whirlpool 192 L 3 Star Single Door Refrigerator",
+      "url": "https://m.media-amazon.com/images/I/51rYgT+8tHL._SL1200_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0095",
+      "productName": "IFB 8 kg 5 Star Senator NEO Front Load Washer",
+      "url": "https://m.media-amazon.com/images/I/71fL9WzM7SL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0096",
+      "productName": "Voltas 1.5 Ton 3 Star Adjustable Inverter Split AC",
+      "url": "https://m.media-amazon.com/images/I/51N6Z26vEIL._SL1000_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0097",
+      "productName": "Dyson V12 Detect Slim Cordless Vacuum Cleaner",
+      "url": "https://m.media-amazon.com/images/I/61f9w3rP4LL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0098",
+      "productName": "Eureka Forbes Quick Clean DX Vacuum Cleaner",
+      "url": "https://m.media-amazon.com/images/I/51H57bS7hBL._SL1100_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0099",
+      "productName": "Havells Monza EC 15 Litre Water Heater",
+      "url": "https://m.media-amazon.com/images/I/51H1B8hF3FL._SL1000_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0100",
+      "productName": "Crompton Ozone 75 Litres Desert Air Cooler",
+      "url": "https://m.media-amazon.com/images/I/61N+V8dF8tL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0101",
+      "productName": "Xiaomi Robot Vacuum Cleaner S10",
+      "url": "https://m.media-amazon.com/images/I/51Z-W3bJ2GL._SL1000_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0102",
+      "productName": "Godrej 180 L 4 Star Direct-Cool Refrigerator",
+      "url": "https://m.media-amazon.com/images/I/61H4hT3Xj4L._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0103",
+      "productName": "Bosch 7 kg 5 Star Front Load Washing Machine",
+      "url": "https://m.media-amazon.com/images/I/71g4aJjQYSL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0104",
+      "productName": "Honeywell Air Purifier i9 with HEPA Filter",
+      "url": "https://m.media-amazon.com/images/I/51rP-a5g8fL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0105",
+      "productName": "Orient Electric Apex-FX 1200mm Ceiling Fan",
+      "url": "https://m.media-amazon.com/images/I/61N7YVjAoyL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0106",
+      "productName": "Philips HD9252/90 Digital Air Fryer 4.1L",
+      "url": "https://m.media-amazon.com/images/I/61s8jF+3WML._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0107",
+      "productName": "Prestige Iris 750W Mixer Grinder with 4 Jars",
+      "url": "https://m.media-amazon.com/images/I/61p-0l57QfL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0108",
+      "productName": "Kent Grand Plus 9-Litre RO+UV+UF Water Purifier",
+      "url": "https://m.media-amazon.com/images/I/71r2n32R44L._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0109",
+      "productName": "Bajaj Deluxe 2000W Induction Cooktop",
+      "url": "https://m.media-amazon.com/images/I/61N+V8dF8tL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0110",
+      "productName": "IFB 24 L Convection Microwave Oven",
+      "url": "https://m.media-amazon.com/images/I/71fL9WzM7SL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0111",
+      "productName": "Pigeon 3 Litre Outer Lid Pressure Cooker",
+      "url": "https://m.media-amazon.com/images/I/51H57bS7hBL._SL1100_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0112",
+      "productName": "Hawkins Contura Black 3L Hard Anodised Cooker",
+      "url": "https://m.media-amazon.com/images/I/61vGQNUEsGL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0113",
+      "productName": "Wonderchef Nutri-blend 400W Mixer Blender",
+      "url": "https://m.media-amazon.com/images/I/61b7U2-ZqGL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0114",
+      "productName": "Borosil Prima 30 Litre Oven Toaster Grill",
+      "url": "https://m.media-amazon.com/images/I/71R2-P6m6HL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0115",
+      "productName": "Morphy Richards 500W Drip Coffee Maker",
+      "url": "https://m.media-amazon.com/images/I/5108uK7s-SL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0116",
+      "productName": "Prestige Royale Plus 3 Burner Gas Stove",
+      "url": "https://m.media-amazon.com/images/I/61KNJav3S9L._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0117",
+      "productName": "Cello Checkers PET Container Set 18-Pieces",
+      "url": "https://m.media-amazon.com/images/I/71b86nZ6-vL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0118",
+      "productName": "Prestige Tri-Ply Stainless Steel Kadhai 24cm",
+      "url": "https://m.media-amazon.com/images/I/71y90J5mJVL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0119",
+      "productName": "Milton Thermosteel Flip Flask 1000ml",
+      "url": "https://m.media-amazon.com/images/I/71Y8+kQWdPL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0120",
+      "productName": "AGARO Marvel 9 Litres Oven Toaster Griller",
+      "url": "https://m.media-amazon.com/images/I/61A1uN60ZBL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0121",
+      "productName": "Levi's Men's 511 Slim Fit Jeans",
+      "url": "https://m.media-amazon.com/images/I/61N-G5S3-YL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0122",
+      "productName": "Allen Solly Men's Regular Fit Polo T-Shirt",
+      "url": "https://m.media-amazon.com/images/I/61K-aD897-L._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0123",
+      "productName": "Peter England Men's Slim Fit Formal Shirt",
+      "url": "https://m.media-amazon.com/images/I/71R2-P6m6HL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0124",
+      "productName": "US Polo Assn. Men's Cotton Casual Shirt",
+      "url": "https://m.media-amazon.com/images/I/5108uK7s-SL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0125",
+      "productName": "Raymond Men's Dark Navy Suit Blazer",
+      "url": "https://m.media-amazon.com/images/I/61yBHA5-nSL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0126",
+      "productName": "Van Heusen Men's Formal Trousers",
+      "url": "https://m.media-amazon.com/images/I/71y90J5mJVL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0127",
+      "productName": "Nike Men's Dri-FIT Training T-Shirt",
+      "url": "https://m.media-amazon.com/images/I/71Y8+kQWdPL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0128",
+      "productName": "Adidas Originals Men's Trefoil Hoodie",
+      "url": "https://m.media-amazon.com/images/I/71e-S3mZ8bL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0129",
+      "productName": "Tommy Hilfiger Men's Printed Casual T-Shirt",
+      "url": "https://m.media-amazon.com/images/I/718tS-3L6CL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0130",
+      "productName": "Wrangler Men's Solid Denim Jacket",
+      "url": "https://m.media-amazon.com/images/I/61SSVxTS93L._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0131",
+      "productName": "Biba Women's Cotton Straight Kurta Set",
+      "url": "https://m.media-amazon.com/images/I/61S9aB8KoCL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0132",
+      "productName": "W for Woman Printed Anarkali Kurta",
+      "url": "https://m.media-amazon.com/images/I/61H4hT3Xj4L._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0133",
+      "productName": "Aurelia Women's Floral Print Rayon Kurti",
+      "url": "https://m.media-amazon.com/images/I/71n56x616IL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0134",
+      "productName": "Levi's Women's 710 Super Skinny Jeans",
+      "url": "https://m.media-amazon.com/images/I/61U0R9S4lJL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0135",
+      "productName": "Vero Moda Women's Solid A-Line Casual Dress",
+      "url": "https://m.media-amazon.com/images/I/61nS-wR8B8L._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0136",
+      "productName": "Zara Women's Tailored Blazer Jacket",
+      "url": "https://m.media-amazon.com/images/I/71e06w6P0YL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0137",
+      "productName": "ONLY Women's High Rise Denim Shorts",
+      "url": "https://m.media-amazon.com/images/I/71sUjV8-sFL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0138",
+      "productName": "H&M Women's Ribbed Cotton Top",
+      "url": "https://m.media-amazon.com/images/I/81m9D71R7-L._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0139",
+      "productName": "Fabindia Women's Silk Blend Ethnic Saree",
+      "url": "https://m.media-amazon.com/images/I/71d5fMDyLQL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0140",
+      "productName": "MANGO Women's Floral Print Wrap Dress",
+      "url": "https://m.media-amazon.com/images/I/71wLp+4N1vL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0141",
+      "productName": "Nike Air Force 1 '07 Men's Sneakers",
+      "url": "https://m.media-amazon.com/images/I/71E4uV40-8L._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0142",
+      "productName": "Adidas Ultraboost Light Running Shoes",
+      "url": "https://m.media-amazon.com/images/I/71SMRqL-wCL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0143",
+      "productName": "Puma Velocity Nitro 2 Running Shoes",
+      "url": "https://m.media-amazon.com/images/I/71vZypjNkPS._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0144",
+      "productName": "Bata Men's Formal Leather Oxford Shoes",
+      "url": "https://m.media-amazon.com/images/I/71N1iCg41-L._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0145",
+      "productName": "Woodland Men's Leather Casual Boots",
+      "url": "https://m.media-amazon.com/images/I/61N7YVjAoyL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0146",
+      "productName": "Crocs Unisex Classic Clogs",
+      "url": "https://m.media-amazon.com/images/I/51T93p59NUL._SL1000_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0147",
+      "productName": "Skechers Men's Go Walk 6 Slip-On",
+      "url": "https://m.media-amazon.com/images/I/51rYgHn12BL._SL1200_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0148",
+      "productName": "Red Tape Men's Casual Walking Sneakers",
+      "url": "https://m.media-amazon.com/images/I/61b1FhH1e6L._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0149",
+      "productName": "Clarks Women's Leather Heel Sandals",
+      "url": "https://m.media-amazon.com/images/I/71lVwl3q-kL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0150",
+      "productName": "Campus Men's Oxyfit Running Shoes",
+      "url": "https://m.media-amazon.com/images/I/61vGQNUEsGL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0151",
+      "productName": "Nivea Soft Light Moisturizing Cream 300ml",
+      "url": "https://m.media-amazon.com/images/I/51Jd306bSFL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0152",
+      "productName": "Mamaearth Onion Hair Fall Control Shampoo 250ml",
+      "url": "https://m.media-amazon.com/images/I/617N7Khc1AL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0153",
+      "productName": "L'Oreal Paris 1.5% Hyaluronic Acid Serum 30ml",
+      "url": "https://m.media-amazon.com/images/I/61ni3t1ryQL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0154",
+      "productName": "Minimalist 10% Niacinamide Face Serum 30ml",
+      "url": "https://m.media-amazon.com/images/I/51F8oY6gNmL._SL1200_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0155",
+      "productName": "Maybelline Fit Me Matte Poreless Foundation 30ml",
+      "url": "https://m.media-amazon.com/images/I/61b7U+3l1ML._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0156",
+      "productName": "Philips BT3211/15 Corded & Cordless Beard Trimmer",
+      "url": "https://m.media-amazon.com/images/I/71Yv8qS5dPL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0157",
+      "productName": "Dyson Supersonic Hair Dryer HD08",
+      "url": "https://m.media-amazon.com/images/I/51w7T4G-YOL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0158",
+      "productName": "Neutrogena Hydro Boost Water Gel 50g",
+      "url": "https://m.media-amazon.com/images/I/61N90jK8HLL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0159",
+      "productName": "Biotique Bio Kelp Protein Shampoo 340ml",
+      "url": "https://m.media-amazon.com/images/I/610C-jT8S2L._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0160",
+      "productName": "Plum Green Tea Alcohol-Free Toner 200ml",
+      "url": "https://m.media-amazon.com/images/I/51K3W6q-B5L._SL1000_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0161",
+      "productName": "Yonex Muscle Power 29 Light Badminton Racket",
+      "url": "https://m.media-amazon.com/images/I/61-vK-D5rFL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0162",
+      "productName": "Cosco Light India Rubber Cricket Ball Pack of 6",
+      "url": "https://m.media-amazon.com/images/I/51p4-1yJ6EL._SL1200_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0163",
+      "productName": "Decathlon Domyos PVC Yoga Mat 4mm",
+      "url": "https://m.media-amazon.com/images/I/71u-O4J0S2L._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0164",
+      "productName": "Nivia Storm Football Size 5",
+      "url": "https://m.media-amazon.com/images/I/61N+V8dF8tL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0165",
+      "productName": "Boldfit Rubber Hex Dumbbells 5kg Pair",
+      "url": "https://m.media-amazon.com/images/I/51aYV1rM7LL._SL1000_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0166",
+      "productName": "Cosco Tenex Tennis Ball Pack of 3",
+      "url": "https://m.media-amazon.com/images/I/51rYgT+8tHL._SL1200_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0167",
+      "productName": "Kore K-DM-20KG Combined Home Gym Kit",
+      "url": "https://m.media-amazon.com/images/I/71fL9WzM7SL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0168",
+      "productName": "SG Sierra Plus Cashmere Willow Cricket Bat",
+      "url": "https://m.media-amazon.com/images/I/51N6Z26vEIL._SL1000_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0169",
+      "productName": "Lifelong LLF45 FitPro Manual Treadmill",
+      "url": "https://m.media-amazon.com/images/I/61f9w3rP4LL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0170",
+      "productName": "Strauss Adjustable Skipping Rope",
+      "url": "https://m.media-amazon.com/images/I/51H57bS7hBL._SL1100_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0171",
+      "productName": "LEGO Classic Medium Creative Brick Box 10696",
+      "url": "https://m.media-amazon.com/images/I/51H1B8hF3FL._SL1000_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0172",
+      "productName": "Hot Wheels 5-Car Gift Pack Assortment",
+      "url": "https://m.media-amazon.com/images/I/61N+V8dF8tL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0173",
+      "productName": "Barbie Signature Collector Fashion Doll",
+      "url": "https://m.media-amazon.com/images/I/51Z-W3bJ2GL._SL1000_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0174",
+      "productName": "LuvLap Sunshine Baby Stroller & Pram",
+      "url": "https://m.media-amazon.com/images/I/61H4hT3Xj4L._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0175",
+      "productName": "Pampers Active Baby Taped Diapers Large 78 Count",
+      "url": "https://m.media-amazon.com/images/I/71g4aJjQYSL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0176",
+      "productName": "Fisher-Price Kick & Play Piano Gym Mat",
+      "url": "https://m.media-amazon.com/images/I/51rP-a5g8fL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0177",
+      "productName": "Beyblade Burst Turbo Evolution Top Set",
+      "url": "https://m.media-amazon.com/images/I/61N7YVjAoyL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0178",
+      "productName": "Funskool Monopoly Deluxe Board Game",
+      "url": "https://m.media-amazon.com/images/I/61s8jF+3WML._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0179",
+      "productName": "Chicco Baby Moments Gentle Body Wash 500ml",
+      "url": "https://m.media-amazon.com/images/I/61p-0l57QfL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0180",
+      "productName": "Mee Mee Multipurpose Musical Baby Walker",
+      "url": "https://m.media-amazon.com/images/I/71r2n32R44L._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0181",
+      "productName": "Atomic Habits by James Clear (Hardcover)",
+      "url": "https://m.media-amazon.com/images/I/81YkqyaFVEL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0182",
+      "productName": "The Psychology of Money by Morgan Housel",
+      "url": "https://m.media-amazon.com/images/I/71g2ednj0JL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0183",
+      "productName": "Ikigai: The Japanese Secret to a Happy Life",
+      "url": "https://m.media-amazon.com/images/I/71tbalAHYCL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0184",
+      "productName": "Rich Dad Poor Dad by Robert T. Kiyosaki",
+      "url": "https://m.media-amazon.com/images/I/81BE7eeKzAL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0185",
+      "productName": "NCERT Complete Physics Class 11 & 12 Set",
+      "url": "https://m.media-amazon.com/images/I/51H57bS7hBL._SL1100_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0186",
+      "productName": "Word Power Made Easy by Norman Lewis",
+      "url": "https://m.media-amazon.com/images/I/81YkqyaFVEL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0187",
+      "productName": "Sapiens: A Brief History of Humankind",
+      "url": "https://m.media-amazon.com/images/I/71g2ednj0JL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0188",
+      "productName": "Think and Grow Rich by Napoleon Hill",
+      "url": "https://m.media-amazon.com/images/I/71tbalAHYCL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0189",
+      "productName": "Man's Search for Meaning by Viktor E. Frankl",
+      "url": "https://m.media-amazon.com/images/I/81BE7eeKzAL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0190",
+      "productName": "Concepts of Physics Vol 1 & 2 by H.C. Verma",
+      "url": "https://m.media-amazon.com/images/I/51H57bS7hBL._SL1100_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0191",
+      "productName": "Solimo 100% Cotton 144 TC Double Bedsheet",
+      "url": "https://m.media-amazon.com/images/I/61vGQNUEsGL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0192",
+      "productName": "Story@Home 2 Piece Door Curtain Set 7 Feet",
+      "url": "https://m.media-amazon.com/images/I/61b7U2-ZqGL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0193",
+      "productName": "Philips 9W E27 LED Warm White Light Bulbs 4 Pack",
+      "url": "https://m.media-amazon.com/images/I/71R2-P6m6HL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0194",
+      "productName": "Wipro Smart LED Bulb 12W Wi-Fi Color Changing",
+      "url": "https://m.media-amazon.com/images/I/5108uK7s-SL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0195",
+      "productName": "Home Centre Metal 3-Tier Wall Shelf Rack",
+      "url": "https://m.media-amazon.com/images/I/61KNJav3S9L._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0196",
+      "productName": "Kuber Industries Saree Storage Bags Pack of 6",
+      "url": "https://m.media-amazon.com/images/I/71b86nZ6-vL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0197",
+      "productName": "Ajanta Quartz Digital Wall Clock Red LED",
+      "url": "https://m.media-amazon.com/images/I/71y90J5mJVL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0198",
+      "productName": "Urban Space Geometric Cushion Cover Set of 5",
+      "url": "https://m.media-amazon.com/images/I/71Y8+kQWdPL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0199",
+      "productName": "Sleepyhead Flip Foam Mattress Queen Size",
+      "url": "https://m.media-amazon.com/images/I/61A1uN60ZBL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0200",
+      "productName": "Pepperfry Solid Sheesham Wood Coffee Table",
+      "url": "https://m.media-amazon.com/images/I/61N-G5S3-YL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    }
+  ],
+  "results": [
+    {
+      "productId": "PROD0001",
+      "productName": "Apple iPhone 16 Pro Max (256 GB)",
+      "url": "https://m.media-amazon.com/images/I/61bf25aG9ML._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0002",
+      "productName": "Samsung Galaxy S24 Ultra 5G",
+      "url": "https://m.media-amazon.com/images/I/71CXhVyg3YL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0003",
+      "productName": "OnePlus 12 5G (Silky Black)",
+      "url": "https://m.media-amazon.com/images/I/717Qo4MH97L._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0004",
+      "productName": "Xiaomi 14 Ultra (White)",
+      "url": "https://m.media-amazon.com/images/I/71v1dY8qjTL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0005",
+      "productName": "Google Pixel 8 Pro (Bay)",
+      "url": "https://m.media-amazon.com/images/I/71Ydb-2x0rL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0006",
+      "productName": "Apple iPhone 15 (128 GB)",
+      "url": "https://m.media-amazon.com/images/I/71657TiCbiL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0007",
+      "productName": "Samsung Galaxy A55 5G",
+      "url": "https://m.media-amazon.com/images/I/71qGismu6NL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0008",
+      "productName": "OnePlus Nord CE4",
+      "url": "https://m.media-amazon.com/images/I/61g1-tJCYAL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0009",
+      "productName": "Redmi Note 13 Pro+ 5G",
+      "url": "https://m.media-amazon.com/images/I/71N7SikV3ML._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0010",
+      "productName": "Realme 12 Pro+ 5G",
+      "url": "https://m.media-amazon.com/images/I/81Ue-ZlJ5EL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0011",
+      "productName": "Vivo X100 Pro 5G",
+      "url": "https://m.media-amazon.com/images/I/7161mBvH8yL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0012",
+      "productName": "Vivo T3 5G",
+      "url": "https://m.media-amazon.com/images/I/71+Fz11vveL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0013",
+      "productName": "iQOO 12 5G",
+      "url": "https://m.media-amazon.com/images/I/61JS7lF2aqL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0014",
+      "productName": "iQOO Z9 5G",
+      "url": "https://m.media-amazon.com/images/I/61L1Iz15KBL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0015",
+      "productName": "Motorola Edge 50 Pro 5G",
+      "url": "https://m.media-amazon.com/images/I/71aT-68qSFL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0016",
+      "productName": "Moto G84 5G",
+      "url": "https://m.media-amazon.com/images/I/71r5u0Z3n0L._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0017",
+      "productName": "POCO X6 Pro 5G",
+      "url": "https://m.media-amazon.com/images/I/719y6o2x1hL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0018",
+      "productName": "Nothing Phone (2a) 5G",
+      "url": "https://m.media-amazon.com/images/I/713SUp1j7mL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0019",
+      "productName": "Google Pixel 7a",
+      "url": "https://m.media-amazon.com/images/I/61sD0Zp6rFL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0020",
+      "productName": "Tecno Camon 30 Premier 5G",
+      "url": "https://m.media-amazon.com/images/I/71L54f9V42L._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0021",
+      "productName": "Infinix Note 40 Pro 5G",
+      "url": "https://m.media-amazon.com/images/I/71R2c8Jp9GL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0022",
+      "productName": "Lava Agni 2 5G",
+      "url": "https://m.media-amazon.com/images/I/61NqWk4rS3L._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0023",
+      "productName": "Honor 200 5G",
+      "url": "https://m.media-amazon.com/images/I/71+2m0T7S2L._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0024",
+      "productName": "Samsung Galaxy M15 5G",
+      "url": "https://m.media-amazon.com/images/I/81L8q2X6VTL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0025",
+      "productName": "Samsung Galaxy Z Fold6 5G",
+      "url": "https://m.media-amazon.com/images/I/71fV-u8XU2L._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0026",
+      "productName": "Apple MacBook Air M3 (13-inch, 8GB, 256GB SSD)",
+      "url": "https://m.media-amazon.com/images/I/71jG+e7roXL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0027",
+      "productName": "Apple MacBook Pro M3 Max (16-inch, 36GB, 1TB SSD)",
+      "url": "https://m.media-amazon.com/images/I/61+A-TnhN5L._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0028",
+      "productName": "ASUS ROG Strix G16 (2024)",
+      "url": "https://m.media-amazon.com/images/I/71S-T68NInL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0029",
+      "productName": "HP Pavilion 15 (13th Gen Intel Core i5)",
+      "url": "https://m.media-amazon.com/images/I/71u9sJm+31L._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0030",
+      "productName": "Dell XPS 13 9340",
+      "url": "https://m.media-amazon.com/images/I/61rUo1U6eML._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0031",
+      "productName": "Lenovo IdeaPad Slim 3 12th Gen i3",
+      "url": "https://m.media-amazon.com/images/I/61Dw5Z8LzJL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0032",
+      "productName": "Acer Aspire 5 13th Gen i5",
+      "url": "https://m.media-amazon.com/images/I/61xK4K-X7IL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0033",
+      "productName": "Lenovo Legion Slim 5 AMD Ryzen 7",
+      "url": "https://m.media-amazon.com/images/I/71g4aJjQYSL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0034",
+      "productName": "HP Victus Gaming AMD Ryzen 5",
+      "url": "https://m.media-amazon.com/images/I/71+G7-70HGL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0035",
+      "productName": "ASUS Vivobook 15 Intel Core i5",
+      "url": "https://m.media-amazon.com/images/I/71c05lTE03L._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0036",
+      "productName": "MSI Thin 15 Intel Core i7",
+      "url": "https://m.media-amazon.com/images/I/71mW1+YnFML._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0037",
+      "productName": "Apple MacBook Air M2 (13-inch, 8GB, 256GB SSD)",
+      "url": "https://m.media-amazon.com/images/I/7104bC167mL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0038",
+      "productName": "Dell G15 5530 Intel Core i5",
+      "url": "https://m.media-amazon.com/images/I/61-9pU2lY0L._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0039",
+      "productName": "Samsung Galaxy Book4 Pro 360",
+      "url": "https://m.media-amazon.com/images/I/71G1M9ZfOML._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0040",
+      "productName": "Acer Nitro V 15 AMD Ryzen 5",
+      "url": "https://m.media-amazon.com/images/I/71a2B6G4YML._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0041",
+      "productName": "Sony WH-1000XM5 Wireless Noise Cancelling Headphones",
+      "url": "https://m.media-amazon.com/images/I/61+btxzpfDL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0042",
+      "productName": "Apple AirPods Pro (2nd Generation) MagSafe USB-C",
+      "url": "https://m.media-amazon.com/images/I/61SUj2aKoEL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0043",
+      "productName": "boAt Airdopes 141 TWS Earbuds",
+      "url": "https://m.media-amazon.com/images/I/61KNJav3S9L._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0044",
+      "productName": "JBL Flip 6 Portable Bluetooth Speaker",
+      "url": "https://m.media-amazon.com/images/I/71b86nZ6-vL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0045",
+      "productName": "Sony WF-1000XM5 TWS Noise Cancelling Earbuds",
+      "url": "https://m.media-amazon.com/images/I/61b7U2-ZqGL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0046",
+      "productName": "Bose QuietComfort Ultra Wireless Headphones",
+      "url": "https://m.media-amazon.com/images/I/51rP-a5g8fL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0047",
+      "productName": "Marshall Emberton II Portable Bluetooth Speaker",
+      "url": "https://m.media-amazon.com/images/I/71nS8eJ7T2L._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0048",
+      "productName": "Noise Two Wireless Over-Ear Headphones",
+      "url": "https://m.media-amazon.com/images/I/61A1uN60ZBL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0049",
+      "productName": "OnePlus Buds 3 TWS Earbuds",
+      "url": "https://m.media-amazon.com/images/I/61N-G5S3-YL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0050",
+      "productName": "Realme Buds Air 5 Pro TWS",
+      "url": "https://m.media-amazon.com/images/I/61K-aD897-L._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0051",
+      "productName": "Sennheiser Momentum 4 Wireless Headphones",
+      "url": "https://m.media-amazon.com/images/I/71R2-P6m6HL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0052",
+      "productName": "JBL Wave Flex TWS Earbuds",
+      "url": "https://m.media-amazon.com/images/I/5108uK7s-SL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0053",
+      "productName": "Boult Audio Z40 TWS Earbuds",
+      "url": "https://m.media-amazon.com/images/I/61yBHA5-nSL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0054",
+      "productName": "Marshall Stanmore III Wireless Speaker",
+      "url": "https://m.media-amazon.com/images/I/71y90J5mJVL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0055",
+      "productName": "Anker Soundcore Motion+ Bluetooth Speaker",
+      "url": "https://m.media-amazon.com/images/I/71Y8+kQWdPL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0056",
+      "productName": "Apple Watch Series 9 GPS 45mm",
+      "url": "https://m.media-amazon.com/images/I/71e-S3mZ8bL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0057",
+      "productName": "Samsung Galaxy Watch6 LTE 44mm",
+      "url": "https://m.media-amazon.com/images/I/718tS-3L6CL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0058",
+      "productName": "Noise ColorFit Pulse 2 Max Smartwatch",
+      "url": "https://m.media-amazon.com/images/I/61SSVxTS93L._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0059",
+      "productName": "Fire-Boltt Ninja Call Pro Plus 1.83 inch",
+      "url": "https://m.media-amazon.com/images/I/61S9aB8KoCL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0060",
+      "productName": "boAt Wave Call Smartwatch",
+      "url": "https://m.media-amazon.com/images/I/61H4hT3Xj4L._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0061",
+      "productName": "Garmin Forerunner 265 GPS Running Smartwatch",
+      "url": "https://m.media-amazon.com/images/I/71n56x616IL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0062",
+      "productName": "Amazfit GTR 4 Smart Watch",
+      "url": "https://m.media-amazon.com/images/I/61U0R9S4lJL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0063",
+      "productName": "Fitbit Charge 6 Fitness Tracker",
+      "url": "https://m.media-amazon.com/images/I/61nS-wR8B8L._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0064",
+      "productName": "OnePlus Watch 2 Classic Smartwatch",
+      "url": "https://m.media-amazon.com/images/I/71e06w6P0YL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0065",
+      "productName": "Titan Talk Smartwatch with BT Calling",
+      "url": "https://m.media-amazon.com/images/I/71sUjV8-sFL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0066",
+      "productName": "Sony Bravia 55 inch 4K Ultra HD Smart LED TV",
+      "url": "https://m.media-amazon.com/images/I/81m9D71R7-L._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0067",
+      "productName": "Samsung 43 inch Crystal 4K Vivid Pro Smart TV",
+      "url": "https://m.media-amazon.com/images/I/71d5fMDyLQL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0068",
+      "productName": "LG 55 inch 4K Ultra HD Smart OLED TV",
+      "url": "https://m.media-amazon.com/images/I/71wLp+4N1vL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0069",
+      "productName": "Xiaomi 43 inch X Series 4K Ultra HD Smart TV",
+      "url": "https://m.media-amazon.com/images/I/71E4uV40-8L._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0070",
+      "productName": "TCL 65 inch Metallic 4K Ultra HD Google TV",
+      "url": "https://m.media-amazon.com/images/I/71SMRqL-wCL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0071",
+      "productName": "OnePlus 32 inch Y Series HD Ready Smart Android TV",
+      "url": "https://m.media-amazon.com/images/I/71vZypjNkPS._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0072",
+      "productName": "VU 55 inch GloLED 4K Smart Google TV",
+      "url": "https://m.media-amazon.com/images/I/71N1iCg41-L._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0073",
+      "productName": "Sony HT-S20R 5.1ch Dolby Digital Soundbar",
+      "url": "https://m.media-amazon.com/images/I/61N7YVjAoyL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0074",
+      "productName": "Fire TV Stick 4K Streaming Device",
+      "url": "https://m.media-amazon.com/images/I/51T93p59NUL._SL1000_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0075",
+      "productName": "BenQ TH575 Full HD DLP Gaming Projector",
+      "url": "https://m.media-amazon.com/images/I/51rYgHn12BL._SL1200_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0076",
+      "productName": "Anker 622 Magnetic Battery (MagGo) 5000mAh",
+      "url": "https://m.media-amazon.com/images/I/61b1FhH1e6L._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0077",
+      "productName": "Mi 20000mAh 18W Fast Charging Power Bank 3i",
+      "url": "https://m.media-amazon.com/images/I/71lVwl3q-kL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0078",
+      "productName": "Apple 20W USB-C Power Adapter",
+      "url": "https://m.media-amazon.com/images/I/61vGQNUEsGL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0079",
+      "productName": "Samsung 25W USB-C Super Fast Charger",
+      "url": "https://m.media-amazon.com/images/I/51Jd306bSFL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0080",
+      "productName": "SanDisk Ultra 128GB microSDXC Memory Card",
+      "url": "https://m.media-amazon.com/images/I/617N7Khc1AL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0081",
+      "productName": "Logitech MX Master 3S Wireless Mouse",
+      "url": "https://m.media-amazon.com/images/I/61ni3t1ryQL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0082",
+      "productName": "Portronics Auto 10 Bluetooth Car Adapter",
+      "url": "https://m.media-amazon.com/images/I/51F8oY6gNmL._SL1200_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0083",
+      "productName": "Spigen Ultra Hybrid Back Cover for iPhone 15",
+      "url": "https://m.media-amazon.com/images/I/61b7U+3l1ML._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0084",
+      "productName": "Ambrane 10000mAh Power Bank Boosted 20W",
+      "url": "https://m.media-amazon.com/images/I/71Yv8qS5dPL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0085",
+      "productName": "boAt Dual Port Rapid Car Charger 18W",
+      "url": "https://m.media-amazon.com/images/I/51w7T4G-YOL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0086",
+      "productName": "Belkin BoostCharge Pro 3-in-1 Wireless Charger",
+      "url": "https://m.media-amazon.com/images/I/61N90jK8HLL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0087",
+      "productName": "Kingston DataTraveler Exodia 64GB USB Pen Drive",
+      "url": "https://m.media-amazon.com/images/I/610C-jT8S2L._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0088",
+      "productName": "TP-Link Archer C6 AC1200 Wi-Fi Router",
+      "url": "https://m.media-amazon.com/images/I/51K3W6q-B5L._SL1000_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0089",
+      "productName": "Amazon Basics USB-C to Lightning Cable 3ft",
+      "url": "https://m.media-amazon.com/images/I/61-vK-D5rFL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0090",
+      "productName": "Portronics Toad II Wireless Optical Mouse",
+      "url": "https://m.media-amazon.com/images/I/51p4-1yJ6EL._SL1200_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0091",
+      "productName": "LG 7 kg 5 Star Inverter Front Load Washer",
+      "url": "https://m.media-amazon.com/images/I/71u-O4J0S2L._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0092",
+      "productName": "Samsung 236 L 3 Star Frost Free Refrigerator",
+      "url": "https://m.media-amazon.com/images/I/61N+V8dF8tL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0093",
+      "productName": "Daikin 1.5 Ton 5 Star Inverter Split AC",
+      "url": "https://m.media-amazon.com/images/I/51aYV1rM7LL._SL1000_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0094",
+      "productName": "Whirlpool 192 L 3 Star Single Door Refrigerator",
+      "url": "https://m.media-amazon.com/images/I/51rYgT+8tHL._SL1200_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0095",
+      "productName": "IFB 8 kg 5 Star Senator NEO Front Load Washer",
+      "url": "https://m.media-amazon.com/images/I/71fL9WzM7SL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0096",
+      "productName": "Voltas 1.5 Ton 3 Star Adjustable Inverter Split AC",
+      "url": "https://m.media-amazon.com/images/I/51N6Z26vEIL._SL1000_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0097",
+      "productName": "Dyson V12 Detect Slim Cordless Vacuum Cleaner",
+      "url": "https://m.media-amazon.com/images/I/61f9w3rP4LL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0098",
+      "productName": "Eureka Forbes Quick Clean DX Vacuum Cleaner",
+      "url": "https://m.media-amazon.com/images/I/51H57bS7hBL._SL1100_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0099",
+      "productName": "Havells Monza EC 15 Litre Water Heater",
+      "url": "https://m.media-amazon.com/images/I/51H1B8hF3FL._SL1000_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0100",
+      "productName": "Crompton Ozone 75 Litres Desert Air Cooler",
+      "url": "https://m.media-amazon.com/images/I/61N+V8dF8tL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0101",
+      "productName": "Xiaomi Robot Vacuum Cleaner S10",
+      "url": "https://m.media-amazon.com/images/I/51Z-W3bJ2GL._SL1000_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0102",
+      "productName": "Godrej 180 L 4 Star Direct-Cool Refrigerator",
+      "url": "https://m.media-amazon.com/images/I/61H4hT3Xj4L._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0103",
+      "productName": "Bosch 7 kg 5 Star Front Load Washing Machine",
+      "url": "https://m.media-amazon.com/images/I/71g4aJjQYSL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0104",
+      "productName": "Honeywell Air Purifier i9 with HEPA Filter",
+      "url": "https://m.media-amazon.com/images/I/51rP-a5g8fL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0105",
+      "productName": "Orient Electric Apex-FX 1200mm Ceiling Fan",
+      "url": "https://m.media-amazon.com/images/I/61N7YVjAoyL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0106",
+      "productName": "Philips HD9252/90 Digital Air Fryer 4.1L",
+      "url": "https://m.media-amazon.com/images/I/61s8jF+3WML._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0107",
+      "productName": "Prestige Iris 750W Mixer Grinder with 4 Jars",
+      "url": "https://m.media-amazon.com/images/I/61p-0l57QfL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0108",
+      "productName": "Kent Grand Plus 9-Litre RO+UV+UF Water Purifier",
+      "url": "https://m.media-amazon.com/images/I/71r2n32R44L._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0109",
+      "productName": "Bajaj Deluxe 2000W Induction Cooktop",
+      "url": "https://m.media-amazon.com/images/I/61N+V8dF8tL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0110",
+      "productName": "IFB 24 L Convection Microwave Oven",
+      "url": "https://m.media-amazon.com/images/I/71fL9WzM7SL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0111",
+      "productName": "Pigeon 3 Litre Outer Lid Pressure Cooker",
+      "url": "https://m.media-amazon.com/images/I/51H57bS7hBL._SL1100_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0112",
+      "productName": "Hawkins Contura Black 3L Hard Anodised Cooker",
+      "url": "https://m.media-amazon.com/images/I/61vGQNUEsGL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0113",
+      "productName": "Wonderchef Nutri-blend 400W Mixer Blender",
+      "url": "https://m.media-amazon.com/images/I/61b7U2-ZqGL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0114",
+      "productName": "Borosil Prima 30 Litre Oven Toaster Grill",
+      "url": "https://m.media-amazon.com/images/I/71R2-P6m6HL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0115",
+      "productName": "Morphy Richards 500W Drip Coffee Maker",
+      "url": "https://m.media-amazon.com/images/I/5108uK7s-SL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0116",
+      "productName": "Prestige Royale Plus 3 Burner Gas Stove",
+      "url": "https://m.media-amazon.com/images/I/61KNJav3S9L._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0117",
+      "productName": "Cello Checkers PET Container Set 18-Pieces",
+      "url": "https://m.media-amazon.com/images/I/71b86nZ6-vL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0118",
+      "productName": "Prestige Tri-Ply Stainless Steel Kadhai 24cm",
+      "url": "https://m.media-amazon.com/images/I/71y90J5mJVL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0119",
+      "productName": "Milton Thermosteel Flip Flask 1000ml",
+      "url": "https://m.media-amazon.com/images/I/71Y8+kQWdPL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0120",
+      "productName": "AGARO Marvel 9 Litres Oven Toaster Griller",
+      "url": "https://m.media-amazon.com/images/I/61A1uN60ZBL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0121",
+      "productName": "Levi's Men's 511 Slim Fit Jeans",
+      "url": "https://m.media-amazon.com/images/I/61N-G5S3-YL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0122",
+      "productName": "Allen Solly Men's Regular Fit Polo T-Shirt",
+      "url": "https://m.media-amazon.com/images/I/61K-aD897-L._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0123",
+      "productName": "Peter England Men's Slim Fit Formal Shirt",
+      "url": "https://m.media-amazon.com/images/I/71R2-P6m6HL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0124",
+      "productName": "US Polo Assn. Men's Cotton Casual Shirt",
+      "url": "https://m.media-amazon.com/images/I/5108uK7s-SL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0125",
+      "productName": "Raymond Men's Dark Navy Suit Blazer",
+      "url": "https://m.media-amazon.com/images/I/61yBHA5-nSL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0126",
+      "productName": "Van Heusen Men's Formal Trousers",
+      "url": "https://m.media-amazon.com/images/I/71y90J5mJVL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0127",
+      "productName": "Nike Men's Dri-FIT Training T-Shirt",
+      "url": "https://m.media-amazon.com/images/I/71Y8+kQWdPL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0128",
+      "productName": "Adidas Originals Men's Trefoil Hoodie",
+      "url": "https://m.media-amazon.com/images/I/71e-S3mZ8bL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0129",
+      "productName": "Tommy Hilfiger Men's Printed Casual T-Shirt",
+      "url": "https://m.media-amazon.com/images/I/718tS-3L6CL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0130",
+      "productName": "Wrangler Men's Solid Denim Jacket",
+      "url": "https://m.media-amazon.com/images/I/61SSVxTS93L._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0131",
+      "productName": "Biba Women's Cotton Straight Kurta Set",
+      "url": "https://m.media-amazon.com/images/I/61S9aB8KoCL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0132",
+      "productName": "W for Woman Printed Anarkali Kurta",
+      "url": "https://m.media-amazon.com/images/I/61H4hT3Xj4L._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0133",
+      "productName": "Aurelia Women's Floral Print Rayon Kurti",
+      "url": "https://m.media-amazon.com/images/I/71n56x616IL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0134",
+      "productName": "Levi's Women's 710 Super Skinny Jeans",
+      "url": "https://m.media-amazon.com/images/I/61U0R9S4lJL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0135",
+      "productName": "Vero Moda Women's Solid A-Line Casual Dress",
+      "url": "https://m.media-amazon.com/images/I/61nS-wR8B8L._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0136",
+      "productName": "Zara Women's Tailored Blazer Jacket",
+      "url": "https://m.media-amazon.com/images/I/71e06w6P0YL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0137",
+      "productName": "ONLY Women's High Rise Denim Shorts",
+      "url": "https://m.media-amazon.com/images/I/71sUjV8-sFL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0138",
+      "productName": "H&M Women's Ribbed Cotton Top",
+      "url": "https://m.media-amazon.com/images/I/81m9D71R7-L._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0139",
+      "productName": "Fabindia Women's Silk Blend Ethnic Saree",
+      "url": "https://m.media-amazon.com/images/I/71d5fMDyLQL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0140",
+      "productName": "MANGO Women's Floral Print Wrap Dress",
+      "url": "https://m.media-amazon.com/images/I/71wLp+4N1vL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0141",
+      "productName": "Nike Air Force 1 '07 Men's Sneakers",
+      "url": "https://m.media-amazon.com/images/I/71E4uV40-8L._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0142",
+      "productName": "Adidas Ultraboost Light Running Shoes",
+      "url": "https://m.media-amazon.com/images/I/71SMRqL-wCL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0143",
+      "productName": "Puma Velocity Nitro 2 Running Shoes",
+      "url": "https://m.media-amazon.com/images/I/71vZypjNkPS._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0144",
+      "productName": "Bata Men's Formal Leather Oxford Shoes",
+      "url": "https://m.media-amazon.com/images/I/71N1iCg41-L._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0145",
+      "productName": "Woodland Men's Leather Casual Boots",
+      "url": "https://m.media-amazon.com/images/I/61N7YVjAoyL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0146",
+      "productName": "Crocs Unisex Classic Clogs",
+      "url": "https://m.media-amazon.com/images/I/51T93p59NUL._SL1000_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0147",
+      "productName": "Skechers Men's Go Walk 6 Slip-On",
+      "url": "https://m.media-amazon.com/images/I/51rYgHn12BL._SL1200_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0148",
+      "productName": "Red Tape Men's Casual Walking Sneakers",
+      "url": "https://m.media-amazon.com/images/I/61b1FhH1e6L._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0149",
+      "productName": "Clarks Women's Leather Heel Sandals",
+      "url": "https://m.media-amazon.com/images/I/71lVwl3q-kL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0150",
+      "productName": "Campus Men's Oxyfit Running Shoes",
+      "url": "https://m.media-amazon.com/images/I/61vGQNUEsGL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0151",
+      "productName": "Nivea Soft Light Moisturizing Cream 300ml",
+      "url": "https://m.media-amazon.com/images/I/51Jd306bSFL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0152",
+      "productName": "Mamaearth Onion Hair Fall Control Shampoo 250ml",
+      "url": "https://m.media-amazon.com/images/I/617N7Khc1AL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0153",
+      "productName": "L'Oreal Paris 1.5% Hyaluronic Acid Serum 30ml",
+      "url": "https://m.media-amazon.com/images/I/61ni3t1ryQL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0154",
+      "productName": "Minimalist 10% Niacinamide Face Serum 30ml",
+      "url": "https://m.media-amazon.com/images/I/51F8oY6gNmL._SL1200_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0155",
+      "productName": "Maybelline Fit Me Matte Poreless Foundation 30ml",
+      "url": "https://m.media-amazon.com/images/I/61b7U+3l1ML._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0156",
+      "productName": "Philips BT3211/15 Corded & Cordless Beard Trimmer",
+      "url": "https://m.media-amazon.com/images/I/71Yv8qS5dPL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0157",
+      "productName": "Dyson Supersonic Hair Dryer HD08",
+      "url": "https://m.media-amazon.com/images/I/51w7T4G-YOL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0158",
+      "productName": "Neutrogena Hydro Boost Water Gel 50g",
+      "url": "https://m.media-amazon.com/images/I/61N90jK8HLL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0159",
+      "productName": "Biotique Bio Kelp Protein Shampoo 340ml",
+      "url": "https://m.media-amazon.com/images/I/610C-jT8S2L._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0160",
+      "productName": "Plum Green Tea Alcohol-Free Toner 200ml",
+      "url": "https://m.media-amazon.com/images/I/51K3W6q-B5L._SL1000_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0161",
+      "productName": "Yonex Muscle Power 29 Light Badminton Racket",
+      "url": "https://m.media-amazon.com/images/I/61-vK-D5rFL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0162",
+      "productName": "Cosco Light India Rubber Cricket Ball Pack of 6",
+      "url": "https://m.media-amazon.com/images/I/51p4-1yJ6EL._SL1200_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0163",
+      "productName": "Decathlon Domyos PVC Yoga Mat 4mm",
+      "url": "https://m.media-amazon.com/images/I/71u-O4J0S2L._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0164",
+      "productName": "Nivia Storm Football Size 5",
+      "url": "https://m.media-amazon.com/images/I/61N+V8dF8tL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0165",
+      "productName": "Boldfit Rubber Hex Dumbbells 5kg Pair",
+      "url": "https://m.media-amazon.com/images/I/51aYV1rM7LL._SL1000_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0166",
+      "productName": "Cosco Tenex Tennis Ball Pack of 3",
+      "url": "https://m.media-amazon.com/images/I/51rYgT+8tHL._SL1200_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0167",
+      "productName": "Kore K-DM-20KG Combined Home Gym Kit",
+      "url": "https://m.media-amazon.com/images/I/71fL9WzM7SL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0168",
+      "productName": "SG Sierra Plus Cashmere Willow Cricket Bat",
+      "url": "https://m.media-amazon.com/images/I/51N6Z26vEIL._SL1000_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0169",
+      "productName": "Lifelong LLF45 FitPro Manual Treadmill",
+      "url": "https://m.media-amazon.com/images/I/61f9w3rP4LL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0170",
+      "productName": "Strauss Adjustable Skipping Rope",
+      "url": "https://m.media-amazon.com/images/I/51H57bS7hBL._SL1100_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0171",
+      "productName": "LEGO Classic Medium Creative Brick Box 10696",
+      "url": "https://m.media-amazon.com/images/I/51H1B8hF3FL._SL1000_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0172",
+      "productName": "Hot Wheels 5-Car Gift Pack Assortment",
+      "url": "https://m.media-amazon.com/images/I/61N+V8dF8tL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0173",
+      "productName": "Barbie Signature Collector Fashion Doll",
+      "url": "https://m.media-amazon.com/images/I/51Z-W3bJ2GL._SL1000_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0174",
+      "productName": "LuvLap Sunshine Baby Stroller & Pram",
+      "url": "https://m.media-amazon.com/images/I/61H4hT3Xj4L._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0175",
+      "productName": "Pampers Active Baby Taped Diapers Large 78 Count",
+      "url": "https://m.media-amazon.com/images/I/71g4aJjQYSL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0176",
+      "productName": "Fisher-Price Kick & Play Piano Gym Mat",
+      "url": "https://m.media-amazon.com/images/I/51rP-a5g8fL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0177",
+      "productName": "Beyblade Burst Turbo Evolution Top Set",
+      "url": "https://m.media-amazon.com/images/I/61N7YVjAoyL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0178",
+      "productName": "Funskool Monopoly Deluxe Board Game",
+      "url": "https://m.media-amazon.com/images/I/61s8jF+3WML._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0179",
+      "productName": "Chicco Baby Moments Gentle Body Wash 500ml",
+      "url": "https://m.media-amazon.com/images/I/61p-0l57QfL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0180",
+      "productName": "Mee Mee Multipurpose Musical Baby Walker",
+      "url": "https://m.media-amazon.com/images/I/71r2n32R44L._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0181",
+      "productName": "Atomic Habits by James Clear (Hardcover)",
+      "url": "https://m.media-amazon.com/images/I/81YkqyaFVEL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0182",
+      "productName": "The Psychology of Money by Morgan Housel",
+      "url": "https://m.media-amazon.com/images/I/71g2ednj0JL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0183",
+      "productName": "Ikigai: The Japanese Secret to a Happy Life",
+      "url": "https://m.media-amazon.com/images/I/71tbalAHYCL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0184",
+      "productName": "Rich Dad Poor Dad by Robert T. Kiyosaki",
+      "url": "https://m.media-amazon.com/images/I/81BE7eeKzAL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0185",
+      "productName": "NCERT Complete Physics Class 11 & 12 Set",
+      "url": "https://m.media-amazon.com/images/I/51H57bS7hBL._SL1100_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0186",
+      "productName": "Word Power Made Easy by Norman Lewis",
+      "url": "https://m.media-amazon.com/images/I/81YkqyaFVEL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0187",
+      "productName": "Sapiens: A Brief History of Humankind",
+      "url": "https://m.media-amazon.com/images/I/71g2ednj0JL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0188",
+      "productName": "Think and Grow Rich by Napoleon Hill",
+      "url": "https://m.media-amazon.com/images/I/71tbalAHYCL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0189",
+      "productName": "Man's Search for Meaning by Viktor E. Frankl",
+      "url": "https://m.media-amazon.com/images/I/81BE7eeKzAL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0190",
+      "productName": "Concepts of Physics Vol 1 & 2 by H.C. Verma",
+      "url": "https://m.media-amazon.com/images/I/51H57bS7hBL._SL1100_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0191",
+      "productName": "Solimo 100% Cotton 144 TC Double Bedsheet",
+      "url": "https://m.media-amazon.com/images/I/61vGQNUEsGL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0192",
+      "productName": "Story@Home 2 Piece Door Curtain Set 7 Feet",
+      "url": "https://m.media-amazon.com/images/I/61b7U2-ZqGL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0193",
+      "productName": "Philips 9W E27 LED Warm White Light Bulbs 4 Pack",
+      "url": "https://m.media-amazon.com/images/I/71R2-P6m6HL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0194",
+      "productName": "Wipro Smart LED Bulb 12W Wi-Fi Color Changing",
+      "url": "https://m.media-amazon.com/images/I/5108uK7s-SL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0195",
+      "productName": "Home Centre Metal 3-Tier Wall Shelf Rack",
+      "url": "https://m.media-amazon.com/images/I/61KNJav3S9L._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0196",
+      "productName": "Kuber Industries Saree Storage Bags Pack of 6",
+      "url": "https://m.media-amazon.com/images/I/71b86nZ6-vL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0197",
+      "productName": "Ajanta Quartz Digital Wall Clock Red LED",
+      "url": "https://m.media-amazon.com/images/I/71y90J5mJVL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0198",
+      "productName": "Urban Space Geometric Cushion Cover Set of 5",
+      "url": "https://m.media-amazon.com/images/I/71Y8+kQWdPL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0199",
+      "productName": "Sleepyhead Flip Foam Mattress Queen Size",
+      "url": "https://m.media-amazon.com/images/I/61A1uN60ZBL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    },
+    {
+      "productId": "PROD0200",
+      "productName": "Pepperfry Solid Sheesham Wood Coffee Table",
+      "url": "https://m.media-amazon.com/images/I/61N-G5S3-YL._SL1500_.jpg",
+      "valid": false,
+      "issue": "fetch failed"
+    }
+  ]
+}

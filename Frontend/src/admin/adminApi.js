@@ -1,4 +1,4 @@
-const API_URL = import.meta.env.VITE_API_URL;
+const API_URL = String(import.meta.env.VITE_API_URL || "").replace(/\/+$/, "");
 
 export const formatAdminCurrency = (amount) =>
   Number(amount || 0).toLocaleString("en-IN", {
@@ -58,14 +58,22 @@ export const adminRequest = async (endpoint, options = {}, user = null) => {
   const token = getAdminToken(user);
   const isFormData = options.body instanceof FormData;
 
-  const response = await fetch(`${API_URL}${endpoint}`, {
-    ...options,
-    headers: {
-      ...(isFormData ? {} : { "Content-Type": "application/json" }),
-      ...(token ? { Authorization: `Bearer ${token}` } : {}),
-      ...(options.headers || {}),
-    },
-  });
+  let response;
+
+  try {
+    response = await fetch(`${API_URL}${endpoint}`, {
+      ...options,
+      headers: {
+        ...(isFormData ? {} : { "Content-Type": "application/json" }),
+        ...(token ? { Authorization: `Bearer ${token}` } : {}),
+        ...(options.headers || {}),
+      },
+    });
+  } catch (error) {
+    throw new Error(
+      "Backend server is unavailable. Please check the deployed API URL and try again."
+    );
+  }
 
   const data = await response.json().catch(() => ({}));
 

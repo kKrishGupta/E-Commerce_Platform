@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <linearGradient id="background" x1="52" y1="34" x2="465" y2="478" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F8FAFC"/>
+      <stop offset="1" stop-color="#E8EEF8"/>
+    </linearGradient>
+    <linearGradient id="phone" x1="183" y1="81" x2="334" y2="430" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#334155"/>
+      <stop offset="1" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="screen" x1="206" y1="124" x2="307" y2="380" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#C7D2FE"/>
+      <stop offset="1" stop-color="#93C5FD"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="48" fill="url(#background)"/>
+  <circle cx="256" cy="256" r="190" fill="#DBEAFE" fill-opacity=".72"/>
+  <rect x="177" y="69" width="158" height="374" rx="31" fill="url(#phone)"/>
+  <rect x="190" y="96" width="132" height="311" rx="18" fill="url(#screen)"/>
+  <rect x="232" y="80" width="48" height="5" rx="2.5" fill="#94A3B8"/>
+  <circle cx="256" cy="424" r="8" fill="#CBD5E1"/>
+  <path d="M216 282c13-34 34-51 63-51 22 0 39 10 51 31-4 44-31 80-74 98-30-14-46-39-48-78l8 0Z" fill="#60A5FA" fill-opacity=".72"/>
+  <path d="M238 211a18 18 0 1 1 36 0 18 18 0 0 1-36 0Z" fill="#F8FAFC"/>
+</svg>

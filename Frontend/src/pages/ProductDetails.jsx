@@ -4,6 +4,8 @@ import { useDispatch } from 'react-redux';
 import {addToCart} from "../redux/cartSlice";
 import '../styles/ProductDetails.css'
 import { API_URL } from '../config/api';
+import ProductImage from "../components/ProductImage";
+import { getProductImage } from "../utils/productImage";
 const ProductDetails = () =>{
   const {id} = useParams();
   const dispatch = useDispatch();
@@ -61,7 +63,7 @@ const ProductDetails = () =>{
         _id: product._id,
         name: product?.name || "",
         price: safePrice,
-        imageUrl: product?.imageUrl || "",
+        imageUrl: getProductImage(product),
         quantity
       }));
       showToast("Product successfully added to cart");
@@ -74,7 +76,7 @@ const ProductDetails = () =>{
         _id: product._id,
         name: product?.name || "",
         price: safePrice,
-        imageUrl: product?.imageUrl || "",
+        imageUrl: getProductImage(product),
         quantity
       }));
       navigate("/cart");
@@ -98,7 +100,7 @@ const ProductDetails = () =>{
             _id: product._id,
             name: product?.name || "",
             price: safePrice,
-            imageUrl: product?.imageUrl || ""
+            imageUrl: getProductImage(product)
           }
         ]));
         showToast("Product added to wishlist");
@@ -148,7 +150,7 @@ if (!product) {
 
       <div className="product-details">
         <div className="detail-image-container">
-          <img src={product?.imageUrl || "/image.png"} alt={product?.name || "Product"} className='detail-image'/>
+          <ProductImage product={product} alt={product?.name || "Product"} className='detail-image'/>
         </div>
 
         <div className="detail-info">
@@ -250,7 +252,7 @@ if (!product) {
 
           <button
             type="button"
-            className="wishlist-btn"
+            className="pd-wishlist-btn"
             onClick={handleWishlist}
           >
             ♡ Wishlist

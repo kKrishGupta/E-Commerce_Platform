@@ -92,9 +92,8 @@
   width:100%;
   max-width:100%;
   min-height:calc(100vh - 80px);
-  display:grid;
-  grid-template-columns:280px minmax(0,1fr);
-  overflow:hidden;
+  display:block;
+  overflow:visible;
   color:var(--admin-dark);
   background:
     radial-gradient(circle at 86% 8%,rgba(37,99,235,.12),transparent 30%),
@@ -109,9 +108,11 @@
 }
 
 .admin-sidebar{
-  position:sticky;
-  top:0;
-  height:100vh;
+  position:fixed;
+  top:76px;
+  left:0;
+  width:280px;
+  height:calc(100vh - 76px);
   padding:22px 18px;
   overflow-y:auto;
   background:
@@ -181,6 +182,8 @@
 .admin-main{
   width:100%;
   min-height:100vh;
+  margin-left:280px;
+  width:calc(100% - 280px);
   padding:24px;
   overflow-x:hidden;
 }
@@ -352,6 +355,15 @@
   display:grid;
   grid-template-columns:repeat(2,minmax(0,1fr));
   gap:18px;
+  align-items:start;
+}
+
+.admin-dashboard-grid > .admin-panel{
+  align-self:start;
+}
+
+.admin-dashboard-grid > .admin-panel[id]{
+  scroll-margin-top:100px;
 }
 
 .admin-panel-wide{
@@ -449,7 +461,8 @@
 .admin-upload-card img{
   width:100%;
   height:280px;
-  object-fit:cover;
+  object-fit:contain;
+  background:#fff;
 }
 
 .admin-upload-card div{
@@ -748,33 +761,82 @@
   text-align:right;
 }
 
+.admin-category-list{
+  max-height:360px;
+  overflow-y:auto;
+  padding-right:6px;
+  scrollbar-width:thin;
+}
+
+.admin-category-list > div{
+  padding:12px 14px;
+  border-radius:14px;
+}
+
+.admin-category-list::-webkit-scrollbar{
+  width:8px;
+}
+
+.admin-category-list::-webkit-scrollbar-thumb{
+  border-radius:999px;
+  background:#bfdbfe;
+}
+
 .admin-mini-metrics{
   display:grid;
   gap:10px;
 }
 
 .admin-chart-bars{
-  min-height:260px;
+  min-height:280px;
+  height:280px;
   display:flex;
-  align-items:end;
+  align-items:stretch;
   gap:14px;
-  padding:22px;
+  padding:24px 22px 18px;
   border-radius:22px;
   background:linear-gradient(180deg,rgba(219,234,254,.42),rgba(255,255,255,.8));
 }
 
-.admin-bar{
+.admin-bar-group{
   flex:1;
-  min-height:34px;
+  min-width:0;
+  height:100%;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:flex-end;
+  gap:8px;
+}
+
+.admin-bar-value,
+.admin-bar-label{
+  color:var(--admin-muted);
+  font-size:12px;
+  font-weight:800;
+  text-align:center;
+  white-space:nowrap;
+}
+
+.admin-bar-value{
+  color:var(--admin-dark);
+  font-size:13px;
+}
+
+.admin-bar{
+  display:block;
+  width:100%;
+  min-height:4px;
+  flex:none;
   border-radius:18px 18px 6px 6px;
   background:linear-gradient(180deg,var(--admin-primary),#60a5fa);
   box-shadow:0 12px 24px rgba(37,99,235,.2);
+  transition:height .35s ease,filter .2s ease;
 }
 
-.admin-bar-1{height:92%;}
-.admin-bar-2{height:68%;}
-.admin-bar-3{height:42%;}
-.admin-bar-4{height:56%;}
+.admin-bar-group:hover .admin-bar{
+  filter:brightness(1.05);
+}
 
 /* ==========================================
             STATES
@@ -922,7 +984,16 @@
 
 @media(max-width:1200px){
   .admin-shell{
-    grid-template-columns:240px minmax(0,1fr);
+    display:block;
+  }
+
+  .admin-sidebar{
+    width:240px;
+  }
+
+  .admin-main{
+    margin-left:240px;
+    width:calc(100% - 240px);
   }
 
   .admin-filters{
@@ -933,11 +1004,18 @@
 @media(max-width:992px){
   .admin-shell{
     grid-template-columns:1fr;
+    display:grid;
+  }
+
+  .admin-main{
+    margin-left:0;
+    width:100%;
   }
 
   .admin-sidebar{
     position:fixed;
-    inset:0 auto 0 0;
+    inset:76px auto 0 0;
+    height:auto;
     width:min(300px,86vw);
     transform:translateX(-105%);
     transition:transform var(--admin-transition);
@@ -984,6 +1062,8 @@
 
 @media(max-width:768px){
   .admin-main{
+    margin-left:0;
+    width:100%;
     padding:16px;
   }
 
@@ -1031,8 +1111,23 @@
   }
 
   .admin-chart-bars{
+    min-height:240px;
+    height:240px;
+    gap:10px;
+    padding:18px 12px 14px;
+  }
+
+  .admin-bar-value,
+  .admin-bar-label{
+    font-size:10px;
+  }
+
+  .admin-upload-card{
     min-height:190px;
-    padding:14px;
+  }
+
+  .admin-upload-card img{
+    height:220px;
   }
 
   .admin-pagination,

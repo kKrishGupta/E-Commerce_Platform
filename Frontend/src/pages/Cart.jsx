@@ -24,6 +24,7 @@ import {
   FaTruck,
   FaUndoAlt,
 } from "react-icons/fa";
+import ProductImage from "../components/ProductImage";
 import "../styles/Cart.css";
 
 const couponRules = {
@@ -229,8 +230,8 @@ const Cart = () => {
                     className="cart-item-image-wrap"
                     aria-label={`View ${item?.name || "product"}`}
                   >
-                    <img
-                      src={item?.imageUrl || "/image.png"}
+                    <ProductImage
+                      product={item}
                       alt={item?.name || "Cart product"}
                       className="cart-item-image"
                     />

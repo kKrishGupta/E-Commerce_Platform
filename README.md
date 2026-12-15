@@ -105,6 +105,9 @@ MONGO_URI=mongodb+srv://<username>:<password>@cluster0.pd8ao91.mongodb.net/ecomm
 # Authentication
 JWT_SECRET=your_super_secret_jwt_key_here
 
+# Optional: grant admin to this verified email (never set from the signup form)
+ADMIN_EMAIL=admin@example.com
+
 # Email SMTP (Nodemailer for OTP)
 EMAIL_USER=your_email@gmail.com
 EMAIL_PASS=your_gmail_app_password
@@ -121,6 +124,8 @@ RAZORPAY_KEY_SECRET=your_razorpay_key_secret
 # Optional Allowed Frontend URL for CORS
 CLIENT_URL=https://e-commerce-platform-7ur3.vercel.app
 ```
+
+To make an account an administrator, set `ADMIN_EMAIL` to its email in the backend environment. Verified registrations with that address are saved with the `admin` role; existing accounts matching it are promoted when they next log in. Restart the backend after changing the setting. Public signup cannot choose its own role.
 
 ### 2. Frontend (`Frontend/.env`)
 Create a `.env` file in the `Frontend/` directory:
