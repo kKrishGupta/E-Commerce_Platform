@@ -42,43 +42,35 @@ const registerUser = async (req, res) => {
         message: "User already exists",
       });
     }
-    await otpModel.deleteMany({
-      email,
-      purpose: "register",
-    });
-
-    // Hash Password
+    // OTP email verification is intentionally disabled for now.
+    // Create and verify the account directly with the password.
     const hashedPassword = await bcrypt.hash(password, 10);
 
-    // Generate OTP
-    const otp = generateOTP();
-
-    // Hash OTP
-    const hashedOtp = await bcrypt.hash(otp, 10);
-
-    // Expiry (5 Minutes)
-    const expiresAt = new Date(Date.now() + 5 * 60 * 1000);
-
-    // Save OTP Data
-    await otpModel.create({
+    const user = await authModel.create({
       name,
       email,
       password: hashedPassword,
-      otp: hashedOtp,
-      purpose: "register",
-      expiresAt,
-      attempts: 0,
+      role: isConfiguredAdminEmail(email) ? "admin" : "user",
+      isVerified: true,
     });
 
-    // Send Email
-    await sendMail({
-      to: email,
-      subject: "Verify Your ShopNest Account",
-      html: otpTemplate(name, otp),
-    });
-    return res.status(200).json({
+    const token = jwt.sign(
+      { id: user._id, role: user.role },
+      process.env.JWT_SECRET,
+      { expiresIn: "7d" }
+    );
+
+    return res.status(201).json({
       success: true,
-      message: "OTP sent successfully. Please verify your email.",
+      message: "Registration successful.",
+      token,
+      user: {
+        id: user._id,
+        name: user.name,
+        email: user.email,
+        role: user.role,
+        isVerified: user.isVerified,
+      },
     });
   } catch (error) {
     console.error(error);

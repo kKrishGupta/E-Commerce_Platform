@@ -1,7 +1,8 @@
-import React, { useState } from "react";
+import React, { useContext, useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import { FaEye, FaEyeSlash } from "react-icons/fa";
 import { API_URL } from "../config/api";
+import { AuthContext } from "../context/AuthContext";
 import "../styles/Auth.css";
 
 const Register = () => {
@@ -13,6 +14,7 @@ const Register = () => {
   const [error, setError] = useState("");
   const [message, setMessage] = useState("");
   const navigate = useNavigate();
+  const { login } = useContext(AuthContext);
 
   const handleSubmit = async (event) => {
     event.preventDefault();
@@ -40,11 +42,8 @@ const Register = () => {
         return;
       }
 
-      sessionStorage.setItem("pendingRegisterEmail", email);
-      setMessage(data.message || "OTP sent successfully. Please verify your email.");
-      navigate("/register/verify-otp", {
-        state: { email },
-      });
+      login(data.user, data.token);
+      navigate("/", { replace: true });
     } catch (registerError) {
       console.error(registerError);
       setError("Something went wrong. Please try again.");
@@ -111,7 +110,7 @@ const Register = () => {
         </label>
 
         <button type="submit" className="btn" disabled={isLoading}>
-          {isLoading ? "Sending OTP..." : "Register"}
+          {isLoading ? "Creating account..." : "Register"}
         </button>
 
         <p>
