@@ -14,6 +14,7 @@ const allowedOrigins = [
   "http://localhost:5174",
   "http://localhost:5175",
   "https://e-commerce-platform-7ur3.vercel.app",
+  "https://e-commerce-platform-7ur3-j9kcxgraf.vercel.app",
   "https://e-commerce-platform-7-git-de7a2f-krish-guptas-projects-5351c1cf.vercel.app",
   "https://e-commerce-platform-7ur3-fti23ah0c.vercel.app",
 ];
@@ -29,6 +30,11 @@ app.use(
 
       // Allow any localhost development port (e.g. 5173, 5174, 3000)
       if (/^http:\/\/(localhost|127\.0\.0\.1):\d+$/.test(origin)) {
+        return callback(null, true);
+      }
+
+      // Allow production and preview deployments for this Vercel project.
+      if (/^https:\/\/e-commerce-platform-7ur3-[a-z0-9-]+\.vercel\.app$/.test(origin)) {
         return callback(null, true);
       }
 
