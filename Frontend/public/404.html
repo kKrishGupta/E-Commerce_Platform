@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ShopNest</title>
+    <script>
+      (function () {
+        var path = window.location.pathname;
+        var search = window.location.search || "";
+        if (path && path !== "/" && !window.location.hash) {
+          window.location.replace("/#" + path + search);
+        } else {
+          window.location.replace("/");
+        }
+      })();
+    </script>
+  </head>
+  <body>Loading ShopNest...</body>
+</html>
