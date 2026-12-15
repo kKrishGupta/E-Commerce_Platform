@@ -20,7 +20,7 @@ const allowedOrigins = [
 ];
 
 if (process.env.CLIENT_URL) {
-  allowedOrigins.push(process.env.CLIENT_URL);
+  allowedOrigins.push(...process.env.CLIENT_URL.split(",").map((url) => url.trim().replace(/\/+$/, "")));
 }
 
 app.use(
@@ -33,8 +33,8 @@ app.use(
         return callback(null, true);
       }
 
-      // Allow production and preview deployments for this Vercel project.
-      if (/^https:\/\/e-commerce-platform-7ur3-[a-z0-9-]+\.vercel\.app$/.test(origin)) {
+      // Allow production and preview deployments from Vercel.
+      if (/^https:\/\/[a-z0-9-]+\.vercel\.app$/.test(origin)) {
         return callback(null, true);
       }
 
